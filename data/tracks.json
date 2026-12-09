@@ -6,7 +6,7 @@
     "year": 1989,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/da/1e/a5da1e54-0d7c-0622-98cd-39938f69bf7b/mzaf_10238680678427184128.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "brass_stabs"
@@ -19,7 +19,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_002",
@@ -39,7 +40,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_003",
@@ -61,7 +63,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_004",
@@ -70,7 +73,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/ed/46/6fed4623-976e-6b7d-2996-dd3a62caef73/mzaf_15593282871376453466.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence",
@@ -84,7 +87,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_005",
@@ -93,7 +97,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/73/02/ea73024c-09ab-4b13-3559-e3547a6172f2/mzaf_5246845638976796738.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -105,7 +109,8 @@
     "mood_and_vibe": [
       "nocturnal",
       "cold_detached"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_006",
@@ -127,7 +132,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_007",
@@ -136,7 +142,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/1d/62/fe1d62bd-f1f0-6293-20f0-a20d436e0e69/mzaf_4982129497529076018.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "arpeggiated_sequence",
       "warm_analog_pad"
@@ -149,7 +155,8 @@
       "euphoric",
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_008",
@@ -158,7 +165,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/8c/7e/ca8c7e67-4f4f-360e-8160-096c3098ba0c/mzaf_6673888955313460995.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "warm_analog_pad"
@@ -170,7 +177,8 @@
     "mood_and_vibe": [
       "euphoric",
       "nocturnal"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_009",
@@ -179,7 +187,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/f4/c39cf490-f85f-a32b-9b33-ee8f9d9b5ce7/mzaf_7233133011223543754.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -193,7 +201,8 @@
       "melancholic",
       "euphoric",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_010",
@@ -214,7 +223,8 @@
     "mood_and_vibe": [
       "melancholic",
       "euphoric"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_011",
@@ -223,7 +233,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/63/9c/3f639c97-b936-9a95-34b4-0cd080841da3/mzaf_12391561037373582379.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "warm_analog_pad"
@@ -235,7 +245,8 @@
     "mood_and_vibe": [
       "euphoric",
       "nocturnal"
-    ]
+    ],
+    "bpm": 63
   },
   {
     "id": "track_012",
@@ -244,7 +255,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/b5/a8/47b5a8c2-f214-4bdf-732d-7bedd5130465/mzaf_17679658174289074261.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "icy_string_machine",
       "warm_analog_pad"
@@ -257,7 +268,8 @@
       "melancholic",
       "nocturnal",
       "contemplative"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_013",
@@ -280,7 +292,8 @@
       "nocturnal",
       "cold_detached",
       "cinematic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_014",
@@ -289,7 +302,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/15/55/aa155583-007f-760e-6cef-42fb2af38670/mzaf_8556341375557824286.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs"
@@ -302,7 +315,8 @@
       "melancholic",
       "romantic",
       "cinematic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_015",
@@ -325,7 +339,8 @@
       "euphoric",
       "cinematic",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_016",
@@ -348,7 +363,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_017",
@@ -370,7 +386,8 @@
     "mood_and_vibe": [
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_018",
@@ -392,7 +409,8 @@
       "romantic",
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_019",
@@ -414,7 +432,8 @@
       "contemplative",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_020",
@@ -423,7 +442,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/5e/f3/c45ef383-ea62-18e9-53f2-d20b1d3b189e/mzaf_17682187674438307496.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -435,7 +454,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_021",
@@ -444,7 +464,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -457,7 +477,8 @@
       "cinematic",
       "anxious",
       "euphoric"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_022",
@@ -466,7 +487,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/3b/95/d93b9502-7e36-5b19-7e90-98470594f03b/mzaf_4092690967393759028.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence"
@@ -479,7 +500,8 @@
       "melancholic",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_023",
@@ -488,7 +510,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/fa/65/7efa650f-f0a7-0bb1-f591-24ff9bc0d639/mzaf_13124194847407858804.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs",
@@ -503,7 +525,8 @@
       "euphoric",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 86
   },
   {
     "id": "track_024",
@@ -512,7 +535,7 @@
     "year": 1989,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/55/29/085529c3-ebe7-9090-1fa7-dd3d12ef4163/mzaf_17867040194221463802.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -524,7 +547,8 @@
       "cinematic",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_025",
@@ -546,7 +570,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_026",
@@ -555,7 +580,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bd/8f/fbbd8f96-b30d-40f6-c91a-7668330390bb/mzaf_5831637823041295870.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -569,7 +594,8 @@
       "cold_detached",
       "neon_drenched",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_027",
@@ -578,7 +604,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/b3/7a/a0b37a71-b5ba-d093-728b-7a8492fa715b/mzaf_14796333547903061695.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -590,7 +616,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_028",
@@ -610,7 +637,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_029",
@@ -619,7 +647,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/15/4e/10154e56-2228-ab0c-0f18-54957623ad80/mzaf_14379489038632448071.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "glassy_dx7_fm"
@@ -630,7 +658,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_030",
@@ -652,7 +681,8 @@
       "euphoric",
       "neon_drenched",
       "nocturnal"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_031",
@@ -661,7 +691,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/d6/84/fcd68443-b3d8-0256-d36c-f5f39dd76f0a/mzaf_9484610306173808675.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "rubbery_moog_bass",
@@ -675,7 +705,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 72
   },
   {
     "id": "track_032",
@@ -684,7 +715,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/20/7f/da207f89-7f97-9aef-f8f0-dfcb8ba779c8/mzaf_13050583443413311956.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "rubbery_moog_bass",
       "glassy_dx7_fm"
@@ -696,7 +727,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 72
   },
   {
     "id": "track_033",
@@ -705,7 +737,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/6f/cb/a46fcb1a-d9c1-a182-9d95-49e5fb9f4a8b/mzaf_12522851200370779650.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -718,7 +750,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 72
   },
   {
     "id": "track_034",
@@ -727,7 +760,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b2/c7/04b2c7f8-81fb-68ad-193e-241afb46cba2/mzaf_12964071310728081785.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -740,7 +773,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_035",
@@ -749,7 +783,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/8a/30/048a30a8-d111-3edf-7d50-ee9c94e8eeef/mzaf_17528551483375383786.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence",
@@ -763,7 +797,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 72
   },
   {
     "id": "track_036",
@@ -772,7 +807,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1f/6b/601f6bc2-a5a1-a55b-10bc-a9ed2d4ab20e/mzaf_12802613921208009441.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence"
@@ -785,7 +820,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_037",
@@ -923,7 +959,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/32/cf/1232cf99-9fec-6145-2f8c-87e80e41b304/mzaf_18150269920969055019.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -934,7 +970,8 @@
     "mood_and_vibe": [
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_044",
@@ -955,7 +992,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_045",
@@ -978,7 +1016,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_046",
@@ -987,7 +1026,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/d9/94/23d994ce-8499-a95d-74da-758aa1c39784/mzaf_13084422113694871541.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence"
@@ -999,7 +1038,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_047",
@@ -1008,7 +1048,7 @@
     "year": 1989,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/59/4d/8b594d3e-63d3-da0f-2aa9-e59e6756790f/mzaf_3487863704237118807.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -1019,7 +1059,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_048",
@@ -1028,7 +1069,7 @@
     "year": 1989,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/5d/4b/575d4bfb-8875-14eb-74c5-da770e83338d/mzaf_13002236664683751943.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1042,7 +1083,8 @@
       "euphoric",
       "romantic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_049",
@@ -1051,7 +1093,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/17/68/ea1768a9-6694-726c-822b-b7b8426dd1d9/mzaf_4644512732711988042.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1063,7 +1105,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_050",
@@ -1084,7 +1127,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_051",
@@ -1107,7 +1151,8 @@
       "cold_detached",
       "nocturnal",
       "anxious"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_052",
@@ -1116,7 +1161,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/c2/b4/90c2b40d-71d8-c1a3-a0e2-cf59c75a5a53/mzaf_7402881944782383558.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -1128,7 +1173,8 @@
     "mood_and_vibe": [
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_053",
@@ -1137,7 +1183,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/51/8f/e3518f34-13b4-796c-f943-ff10efbad41c/mzaf_7190606827071055178.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -1150,7 +1196,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_054",
@@ -1159,7 +1206,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/e8/39/4ce83930-c339-a448-141d-dcb77c44d000/mzaf_16994534241031261798.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -1172,7 +1219,8 @@
       "cold_detached",
       "nocturnal",
       "melancholic"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_055",
@@ -1181,7 +1229,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/b3/67/72b36778-a19b-939b-c0b0-04c27845464e/mzaf_1033085561391967299.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence"
@@ -1194,7 +1242,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_056",
@@ -1203,7 +1252,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/11/d5/1a11d5b1-a7bd-ed8b-d781-a180d1a5c670/mzaf_14294825778864479275.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence",
@@ -1217,7 +1266,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_057",
@@ -1226,7 +1276,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/63/70/be6370bb-a582-75f6-565c-61f257de9c70/mzaf_2197995436629206379.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "rubbery_moog_bass"
@@ -1239,7 +1289,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 74
   },
   {
     "id": "track_058",
@@ -1260,7 +1311,8 @@
     "mood_and_vibe": [
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_059",
@@ -1269,7 +1321,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/44/35/2844356e-d8bf-4a70-17ce-01a2d922815f/mzaf_11939320936481999710.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -1280,7 +1332,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_060",
@@ -1289,7 +1342,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/8b/ff/bd8bffae-c3dd-6c48-a100-b1239b2fc625/mzaf_8734834361235708506.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -1301,7 +1354,8 @@
     "mood_and_vibe": [
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_061",
@@ -1310,7 +1364,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/c8/30/a0c83026-909f-c8d3-8c44-0d082b944c48/mzaf_5063635919129440106.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1322,7 +1376,8 @@
     "mood_and_vibe": [
       "euphoric",
       "contemplative"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_062",
@@ -1331,7 +1386,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/c0/9f/12c09f7a-523f-6526-0bcb-2eacad006d18/mzaf_14916240009746884755.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -1342,7 +1397,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_063",
@@ -1351,7 +1407,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/de/d5/7dded50e-40e7-e7de-d895-73b4a962552d/mzaf_5064345565429997014.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1362,7 +1418,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_064",
@@ -1385,7 +1442,8 @@
       "euphoric",
       "cinematic",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_065",
@@ -1394,7 +1452,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/5f/1e/605f1eab-6ffb-44a8-7680-4b0ef2b6744b/mzaf_10353514173388885152.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -1405,7 +1463,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_066",
@@ -1414,7 +1473,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/ad/08/17ad083d-e855-4c86-1cd6-61398df1e925/mzaf_14640517135923428305.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -1427,7 +1486,8 @@
       "cinematic",
       "contemplative",
       "melancholic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_067",
@@ -1436,7 +1496,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ff/80/11ff809e-c43e-a1ed-59d5-eb0ddf47fd95/mzaf_8953067259999919724.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -1449,7 +1509,8 @@
       "nocturnal",
       "cinematic",
       "contemplative"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_068",
@@ -1458,7 +1519,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/74/48/1274484f-b19f-3613-cb38-f8a28bf2eb1c/mzaf_16619742326192387390.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "icy_string_machine"
@@ -1471,7 +1532,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_069",
@@ -1480,7 +1542,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/70/86957021-37fb-329b-7a4d-912ea2b72487/mzaf_8306013508698851599.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1494,7 +1556,8 @@
       "nocturnal",
       "cold_detached",
       "cinematic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_070",
@@ -1516,7 +1579,8 @@
       "cinematic",
       "romantic",
       "euphoric"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_071",
@@ -1525,7 +1589,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/e5/dd/61e5ddee-f09b-1f72-3c6c-79ba99e9d899/mzaf_10152781656309648547.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -1538,7 +1602,8 @@
       "romantic",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_072",
@@ -1561,7 +1626,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_073",
@@ -1584,7 +1650,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_074",
@@ -1605,7 +1672,8 @@
     "mood_and_vibe": [
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_075",
@@ -1614,7 +1682,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bd/45/9ebd45a8-89c1-969b-f6b8-2321b18b8c21/mzaf_1158991891469424735.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1627,7 +1695,8 @@
       "neon_drenched",
       "euphoric",
       "cinematic"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_076",
@@ -1636,7 +1705,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/60/14/d6601495-c309-4800-85dc-8d05cbe14db4/mzaf_4167419638824468579.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "icy_string_machine",
@@ -1650,7 +1719,8 @@
       "nocturnal",
       "romantic",
       "cinematic"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_077",
@@ -1659,7 +1729,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/ec/9b/f1ec9b83-d6dd-6d5d-0510-48e37852d5a6/mzaf_9399800435243553234.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1671,7 +1741,8 @@
     "mood_and_vibe": [
       "nocturnal",
       "romantic"
-    ]
+    ],
+    "bpm": 60
   },
   {
     "id": "track_078",
@@ -1680,7 +1751,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/29/38/09293829-f79a-2c08-3b1b-9e9f30d8d58d/mzaf_9458079905627291924.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -1693,7 +1764,8 @@
       "nocturnal",
       "melancholic",
       "anxious"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_079",
@@ -1702,7 +1774,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/c4/ca/ccc4cad8-a017-555d-319c-1cc3c9a19ab5/mzaf_15739754247203813299.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -1715,7 +1787,8 @@
       "euphoric",
       "neon_drenched",
       "anxious"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_080",
@@ -1724,7 +1797,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/33/8b/1b338b32-7faf-0a4b-4576-3b20d0319f50/mzaf_1667592872005991696.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "icy_string_machine"
@@ -1737,7 +1810,8 @@
       "nocturnal",
       "anxious",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 83
   },
   {
     "id": "track_081",
@@ -1746,7 +1820,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/7b/75/a97b7502-553e-47f5-7e9a-77d2f90eb223/mzaf_15734989045858230519.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -1758,7 +1832,8 @@
     "mood_and_vibe": [
       "melancholic",
       "romantic"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_082",
@@ -1767,7 +1842,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/37/07/d13707d6-a840-dc61-c823-52549ce50d78/mzaf_12276955718049684542.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -1779,7 +1854,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_083",
@@ -1788,7 +1864,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5c/00/d45c0055-7eaa-76ce-487d-e24f9de91126/mzaf_34876529907008451.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -1801,7 +1877,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_084",
@@ -1823,7 +1900,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_085",
@@ -1844,7 +1922,8 @@
     "mood_and_vibe": [
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_086",
@@ -1853,7 +1932,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/3a/54/a53a5437-59c7-ae80-a2be-f8f3386a595d/mzaf_4039288622607218253.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -1865,7 +1944,8 @@
     "mood_and_vibe": [
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_087",
@@ -1874,7 +1954,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/4b/0b/2d4b0b8b-d1f3-1f98-a071-a10d08e5daf4/mzaf_2784005609313376726.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1888,7 +1968,8 @@
       "neon_drenched",
       "cold_detached",
       "euphoric"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_088",
@@ -1897,7 +1978,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/eb/9f/25eb9fd7-b7eb-843b-c4f4-f45c44000f5c/mzaf_9456988152219147802.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "high_energy_club",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1911,7 +1992,8 @@
       "nocturnal",
       "cold_detached",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_089",
@@ -1920,7 +2002,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/bc/cb/19bccb92-e4e6-5225-b288-a8b376b6bab3/mzaf_3900446327280095364.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1933,7 +2015,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_090",
@@ -1954,7 +2037,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_091",
@@ -1963,7 +2047,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/a4/a1/16a4a1b9-1fde-3946-7c18-6a5b889117c9/mzaf_214346666881172777.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -1977,7 +2061,8 @@
       "neon_drenched",
       "euphoric",
       "cold_detached"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_092",
@@ -1986,7 +2071,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/42/36/b442367e-22d4-c599-878b-d6b62be15a8e/mzaf_3433652354875363663.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -2000,7 +2085,8 @@
       "euphoric",
       "neon_drenched",
       "anxious"
-    ]
+    ],
+    "bpm": 81
   },
   {
     "id": "track_093",
@@ -2021,7 +2107,8 @@
     "mood_and_vibe": [
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_094",
@@ -2030,7 +2117,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/ad/0b/bfad0bab-754e-cfde-d867-84e3d31d3525/mzaf_5419093474579869548.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -2042,7 +2129,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_095",
@@ -2051,7 +2139,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/f4/b2/daf4b26a-83da-1e34-bbba-546e253798c7/mzaf_14148949332076372597.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -2064,7 +2152,8 @@
       "melancholic",
       "cinematic",
       "contemplative"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_096",
@@ -2073,7 +2162,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/84/32/9e84322b-8044-035e-eb1c-be16dddc1823/mzaf_17585078443078952641.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -2087,7 +2176,8 @@
       "euphoric",
       "neon_drenched",
       "melancholic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_097",
@@ -2096,7 +2186,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/d4/c1/6fd4c183-4819-3bda-f063-79469e59e2d6/mzaf_15732023178680933489.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -2109,7 +2199,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_098",
@@ -2118,7 +2209,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/69/cc/9669cc84-b2a1-0d2f-db28-ca544ec9e69b/mzaf_5863433234091366851.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad",
@@ -2132,7 +2223,8 @@
       "cinematic",
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_099",
@@ -2141,7 +2233,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/cc/eb/a4cceb9c-5814-603f-3d8b-6628f08d0a45/mzaf_7115726404833449856.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -2155,7 +2247,8 @@
       "euphoric",
       "neon_drenched",
       "cinematic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_100",
@@ -2164,7 +2257,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/fd/07/05fd07a4-1629-4ae2-2729-3957008d52ff/mzaf_10954647695925640564.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -2177,7 +2270,8 @@
       "melancholic",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_101",
@@ -2186,7 +2280,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/03/4f/f2034f41-707f-7111-bc63-e5d3cf7f2240/mzaf_17215043934336702540.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -2199,7 +2293,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 172
   },
   {
     "id": "track_102",
@@ -2208,7 +2303,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/7f/cc/a37fccc3-5465-010f-d79f-4cedd06a10fa/mzaf_10915559843062191245.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -2221,7 +2316,8 @@
       "cinematic",
       "melancholic",
       "euphoric"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_103",
@@ -2244,7 +2340,8 @@
       "neon_drenched",
       "euphoric",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_104",
@@ -2253,7 +2350,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/9f/5f/e79f5f65-3576-dff1-e5f9-cdc34ac0af61/mzaf_17186274904232455595.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs"
@@ -2266,7 +2363,8 @@
       "euphoric",
       "cinematic",
       "anxious"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_105",
@@ -2275,7 +2373,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/1d/13/ba1d1390-42be-f67d-f55d-bc81ecfbabc2/mzaf_14781768301682065331.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -2288,7 +2386,8 @@
       "melancholic",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_106",
@@ -2297,7 +2396,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/86/b0/5886b025-5c2d-04c4-99c7-ba0f62234f45/mzaf_18270796402308499302.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -2311,7 +2410,8 @@
       "cinematic",
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_107",
@@ -2333,7 +2433,8 @@
       "romantic",
       "cinematic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 96
   },
   {
     "id": "track_108",
@@ -2342,7 +2443,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/91/e4/c191e4ca-10a9-6a2a-b8c6-fd7eda8145bc/mzaf_4318121278501130471.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence",
@@ -2356,7 +2457,8 @@
       "melancholic",
       "nocturnal",
       "romantic"
-    ]
+    ],
+    "bpm": 172
   },
   {
     "id": "track_109",
@@ -2365,7 +2467,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/68/f2/ec68f2e7-3122-16f5-3467-299f8c25d8ec/mzaf_15652117932755280648.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine",
@@ -2379,7 +2481,8 @@
       "cinematic",
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_110",
@@ -2388,7 +2491,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/78/00/80780099-ee7b-3934-403b-84b7b3e37481/mzaf_7585146849910116187.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence",
@@ -2402,7 +2505,8 @@
       "euphoric",
       "cinematic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_111",
@@ -2411,7 +2515,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/4b/8e/384b8e43-cbd2-860a-256f-fc8185c63913/mzaf_7108870492855277686.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence",
@@ -2425,7 +2529,8 @@
       "melancholic",
       "cinematic",
       "anxious"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_112",
@@ -2434,7 +2539,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/e3/1c/d3e31c3c-b487-ca38-af4a-a68eab55dacb/mzaf_7474574646497126469.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine",
@@ -2448,7 +2553,8 @@
       "cinematic",
       "nocturnal",
       "melancholic"
-    ]
+    ],
+    "bpm": 76
   },
   {
     "id": "track_113",
@@ -2457,7 +2563,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/7d/cc/cd7dcc7a-82b0-0b99-b269-2b6188a21043/mzaf_7467534063278395756.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine",
@@ -2471,7 +2577,8 @@
       "melancholic",
       "nocturnal",
       "cold_detached"
-    ]
+    ],
+    "bpm": 83
   },
   {
     "id": "track_114",
@@ -2480,7 +2587,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/2e/7c/c82e7c63-299a-8582-4655-e32fa9a0187e/mzaf_9621411999740097285.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "rubbery_moog_bass",
@@ -2494,7 +2601,8 @@
       "nocturnal",
       "anxious",
       "cold_detached"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_115",
@@ -2517,7 +2625,8 @@
       "nocturnal",
       "cold_detached",
       "melancholic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_116",
@@ -2539,7 +2648,8 @@
       "neon_drenched",
       "cinematic",
       "euphoric"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_117",
@@ -2548,7 +2658,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/7a/05/787a05bc-67c3-f14d-3696-c91bd393216c/mzaf_3455531040032798641.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "glassy_dx7_fm"
@@ -2560,7 +2670,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_118",
@@ -2569,7 +2680,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/c0/35/c8c035e6-c313-f4bc-9b9a-131c1d94ce5d/mzaf_8406888886099051982.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine",
@@ -2583,7 +2694,8 @@
       "melancholic",
       "romantic",
       "cinematic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_119",
@@ -2606,7 +2718,8 @@
       "cinematic",
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_120",
@@ -2627,7 +2740,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_121",
@@ -2636,7 +2750,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/35/d0/5135d08c-8d7b-3467-fe26-7c0d214aa0b9/mzaf_6487709579432902454.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence",
@@ -2650,7 +2764,8 @@
       "neon_drenched",
       "euphoric",
       "cinematic"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_122",
@@ -2671,7 +2786,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_123",
@@ -2692,7 +2808,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_124",
@@ -2715,7 +2832,8 @@
       "nocturnal",
       "euphoric",
       "anxious"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_125",
@@ -2724,7 +2842,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/fb/68/2dfb68dc-fb92-433b-e464-48d33c1b6a9c/mzaf_13166146063951420567.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -2737,7 +2855,8 @@
       "melancholic",
       "contemplative",
       "nocturnal"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_126",
@@ -2746,7 +2865,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/6d/0a/7f6d0a96-003a-d4d2-512b-2bdc6e3fc0aa/mzaf_1157165916668100286.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -2759,7 +2878,8 @@
       "romantic",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 199
   },
   {
     "id": "track_127",
@@ -2768,7 +2888,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/f8/15/b8f815fb-5914-cb52-e68f-6f5c0a469498/mzaf_765034740982396254.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -2781,7 +2901,8 @@
       "euphoric",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_128",
@@ -2790,7 +2911,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/ba/c7/1abac7b7-8b17-283f-dcbb-917aa3c2a9c8/mzaf_16482098813352251046.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -2803,7 +2924,8 @@
       "melancholic",
       "cinematic",
       "contemplative"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_129",
@@ -2812,7 +2934,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/d3/99/7dd39952-f1cb-15c7-fecc-c98308bab817/mzaf_10463336643559963253.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "rubbery_moog_bass",
       "brass_stabs"
@@ -2825,7 +2947,8 @@
       "nocturnal",
       "cold_detached",
       "cinematic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_130",
@@ -2834,7 +2957,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/69/7c/ac697c2d-ab9e-26fa-18cc-e893128c817d/mzaf_14581382937320037352.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs"
@@ -2846,7 +2969,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_131",
@@ -2855,7 +2979,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/bf/de/6fbfdeb2-97ea-928d-109c-890bd6e33efc/mzaf_787390970746414149.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -2868,7 +2992,8 @@
       "romantic",
       "cinematic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 74
   },
   {
     "id": "track_132",
@@ -2877,7 +3002,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/77/42/6b7742c7-7a9a-3329-cb89-9c82926432f8/mzaf_13166666944237627433.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "rubbery_moog_bass",
@@ -2891,7 +3016,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_133",
@@ -2900,7 +3026,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/34/02/96340252-4816-592c-b273-c8e1ac96d51c/mzaf_16212818316725313646.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad",
@@ -2914,7 +3040,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_134",
@@ -2923,7 +3050,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/97/16/0d9716f1-9b07-20d2-ad02-b6514855437a/mzaf_7471839695260117815.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs",
@@ -2937,7 +3064,8 @@
       "neon_drenched",
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 78
   },
   {
     "id": "track_135",
@@ -2946,7 +3074,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/5f/bd/d85fbdf6-31d1-3d4f-4d76-9e5b60271fe2/mzaf_6861965923765176738.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -2958,7 +3086,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_136",
@@ -2980,7 +3109,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_137",
@@ -2989,7 +3119,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2b/a4/a42ba47a-79cb-e232-3493-75d18328e5c1/mzaf_2306398014835809735.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3002,7 +3132,8 @@
       "contemplative",
       "cold_detached",
       "cinematic"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_138",
@@ -3011,7 +3142,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/f3/33/a7f333bb-e8a9-abb7-2dec-8047fc7c44dc/mzaf_1962801421075449361.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -3024,7 +3155,8 @@
       "euphoric",
       "cinematic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_139",
@@ -3046,7 +3178,8 @@
       "cinematic",
       "contemplative",
       "melancholic"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_140",
@@ -3068,7 +3201,8 @@
       "euphoric",
       "cinematic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_141",
@@ -3091,7 +3225,8 @@
       "euphoric",
       "cinematic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_142",
@@ -3100,7 +3235,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7e/92/997e92ee-10d8-8900-e914-3166ed711c14/mzaf_9558908615238177735.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -3114,7 +3249,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_143",
@@ -3123,7 +3259,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3f/46/493f469e-1225-28c2-c81e-cb3ccff54d62/mzaf_7020591321741088177.plus.aac.p.m4a",
     "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -3136,7 +3272,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_144",
@@ -3159,7 +3296,8 @@
       "euphoric",
       "romantic",
       "cinematic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_145",
@@ -3181,7 +3319,8 @@
       "romantic",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_146",
@@ -3190,7 +3329,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/5e/b3/aa5eb319-8279-b0cd-0a3f-0ab108babbce/mzaf_4149895035437459585.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3203,7 +3342,8 @@
       "melancholic",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_147",
@@ -3225,7 +3365,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_148",
@@ -3234,7 +3375,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/5a/32/345a32b6-fdfe-c9cd-fdc7-4de1f1ecf754/mzaf_15391957358186662262.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -3246,7 +3387,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "euphoric"
-    ]
+    ],
+    "bpm": 81
   },
   {
     "id": "track_149",
@@ -3269,7 +3411,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_150",
@@ -3278,7 +3421,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/84/c7/3884c73f-2e8b-3aa3-fc96-8449f5e179a6/mzaf_13757292914009613234.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3291,7 +3434,8 @@
       "nocturnal",
       "cinematic",
       "romantic"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_151",
@@ -3313,7 +3457,8 @@
       "nocturnal",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 62
   },
   {
     "id": "track_152",
@@ -3322,7 +3467,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/36/e0/9f36e0fa-c62f-fc02-e0d1-1adce1cb0736/mzaf_6506574638272335513.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3335,7 +3480,8 @@
       "nocturnal",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_153",
@@ -3357,7 +3503,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 55
   },
   {
     "id": "track_154",
@@ -3366,7 +3513,7 @@
     "year": 1989,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/10/38/39/103839aa-1230-d687-525b-aaf8e8be8c77/mzaf_14220682979438436623.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -3379,7 +3526,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_155",
@@ -3399,7 +3547,8 @@
     "mood_and_vibe": [
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_156",
@@ -3419,7 +3568,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_157",
@@ -3428,7 +3578,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/f6/af/edf6afd3-9266-aae2-62a7-4f8cc1f8571a/mzaf_14796294083283434961.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -3440,7 +3590,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_158",
@@ -3449,7 +3600,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/70/a5/1f70a573-c0b1-115c-c0d3-acf6bd2fd3de/mzaf_13440441657349028228.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -3462,7 +3613,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_159",
@@ -3485,7 +3637,8 @@
       "romantic",
       "euphoric",
       "contemplative"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_160",
@@ -3494,7 +3647,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f7/b1/d9f7b181-91eb-07cc-62f9-aa86efd0b50a/mzaf_8845737899512495148.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "warm_analog_pad"
@@ -3507,7 +3660,8 @@
       "melancholic",
       "contemplative",
       "cold_detached"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_161",
@@ -3516,7 +3670,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/da/c9/6ddac908-51c5-985d-f6e1-967bab49050b/mzaf_15344952758161236887.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3528,7 +3682,8 @@
     "mood_and_vibe": [
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_162",
@@ -3537,7 +3692,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/33/dd/ae33dd1f-b05e-ca0b-a2f4-c3cd52d583fd/mzaf_2265654042816059891.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3550,7 +3705,8 @@
       "contemplative",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_163",
@@ -3570,7 +3726,8 @@
     "mood_and_vibe": [
       "contemplative",
       "melancholic"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_164",
@@ -3579,7 +3736,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3d/e3/403de3f2-9a66-4e79-e8b8-c9c81b884dc8/mzaf_17422051308176150959.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3592,7 +3749,8 @@
       "contemplative",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_165",
@@ -3601,7 +3759,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/02/4c/d3024c84-4f69-d50b-922d-e0ac1ae5819b/mzaf_1148312469576745603.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3613,7 +3771,8 @@
     "mood_and_vibe": [
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_166",
@@ -3622,7 +3781,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/a8/1b/99a81b3e-8d9b-fa89-d27b-b3c8f0ea73f2/mzaf_14344641615202287903.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3634,7 +3793,8 @@
     "mood_and_vibe": [
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_167",
@@ -3643,7 +3803,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/42/58/a1425804-3ad7-2b9a-c5d6-93662e7a395e/mzaf_6265517163999713037.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3656,7 +3816,8 @@
       "cinematic",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_168",
@@ -3665,7 +3826,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/a9/12/cca912cc-168c-ab53-424c-ea24cc498566/mzaf_10194781279409406926.plus.aac.p.m4a",
     "subgenre": "electropop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -3678,7 +3839,8 @@
       "anxious",
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_169",
@@ -3687,7 +3849,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/a4/59/fba459aa-9032-3f55-99e9-bd5efd29a0b6/mzaf_9046061438651787087.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3700,7 +3862,8 @@
       "contemplative",
       "cinematic",
       "melancholic"
-    ]
+    ],
+    "bpm": 92
   },
   {
     "id": "track_170",
@@ -3709,7 +3872,7 @@
     "year": 1988,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/27/84/0227841f-e0ba-21cc-5522-05b413c4f477/mzaf_2138382573486937451.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3722,7 +3885,8 @@
       "contemplative",
       "romantic",
       "melancholic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_171",
@@ -3731,7 +3895,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/c1/b3/edc1b32c-10f0-ff04-2e8b-938cd5826d72/mzaf_4220951410890632341.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3744,7 +3908,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_172",
@@ -3753,7 +3918,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/bb/b0/ffbbb0e0-a1e2-ada1-00fb-4e2d07baaa10/mzaf_68819757721621230.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3766,7 +3931,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_173",
@@ -3775,7 +3941,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/5a/25/765a2560-0fc3-b863-26ad-cba61a87ff42/mzaf_18115829206937510782.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3787,7 +3953,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_174",
@@ -3807,7 +3974,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_175",
@@ -3816,7 +3984,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/51/3b/a3513bad-0a11-7170-3ddd-aedaa83f88bc/mzaf_3599537888854434970.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -3829,7 +3997,8 @@
       "contemplative",
       "romantic",
       "cinematic"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_176",
@@ -3971,7 +4140,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8a/64/74/8a647449-335c-fe15-4a74-ece1316df2d6/mzaf_18056327454409499734.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -3984,7 +4153,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_183",
@@ -4003,7 +4173,8 @@
     "mood_and_vibe": [
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 89
   },
   {
     "id": "track_184",
@@ -4012,7 +4183,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/ce/29/01ce2979-bba7-2234-0f09-bb0c32ee746d/mzaf_6311098871171617062.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs"
@@ -4023,7 +4194,8 @@
     "mood_and_vibe": [
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_185",
@@ -4032,7 +4204,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/89/f2/7d89f230-a851-11b5-c8c1-f95226ecfa3b/mzaf_14386369802919543218.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -4045,7 +4217,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_186",
@@ -4054,7 +4227,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/a6/93/44a69305-d8a3-670e-b0c0-4886db77a6f8/mzaf_3361601870220925951.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "glassy_dx7_fm"
@@ -4066,7 +4239,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_187",
@@ -4088,7 +4262,8 @@
       "melancholic",
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 86
   },
   {
     "id": "track_188",
@@ -4097,7 +4272,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/d6/fa/18d6fa54-961b-3c37-14b6-aa7ed1c86785/mzaf_11001037027803920381.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -4108,7 +4283,8 @@
     "mood_and_vibe": [
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_189",
@@ -4128,7 +4304,8 @@
     "mood_and_vibe": [
       "contemplative",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_190",
@@ -4137,7 +4314,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/ae/69/2eae698a-1f1a-745b-ed85-301e836a007e/mzaf_5767895202263407739.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "brass_stabs",
       "warm_analog_pad"
@@ -4149,7 +4326,8 @@
     "mood_and_vibe": [
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_191",
@@ -4158,7 +4336,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/d5/aa/ead5aae1-8cbc-90af-a535-fe7a21bb8b99/mzaf_10212043080265165029.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -4170,7 +4348,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_192",
@@ -4179,7 +4358,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/90/a7/c490a7b8-dc86-69e1-4c00-db453728548b/mzaf_11259684147842048427.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "brass_stabs"
@@ -4190,7 +4369,8 @@
     "mood_and_vibe": [
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_193",
@@ -4199,7 +4379,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/25/7d/23257d5c-2a21-75f1-d3e8-cc59f2c2ee7a/mzaf_1456562234560961728.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -4212,7 +4392,8 @@
       "romantic",
       "contemplative",
       "cinematic"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_194",
@@ -4221,7 +4402,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/8c/cd/698ccd6b-5d15-ee66-03da-0720a638e05b/mzaf_1635914981150237020.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "glassy_dx7_fm"
@@ -4234,7 +4415,8 @@
       "melancholic",
       "romantic",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_195",
@@ -4256,7 +4438,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_196",
@@ -4265,7 +4448,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/7b/53/3a7b536f-8cb4-24f1-e70d-45aafe4ade6e/mzaf_9190409353486219211.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence",
@@ -4278,7 +4461,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_197",
@@ -4287,7 +4471,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/0b/83/bb0b8380-1810-1b60-a0a7-a4014e2b7d00/mzaf_6690983168878858143.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -4300,7 +4484,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_198",
@@ -4309,7 +4494,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/a4/7c/24a47c60-d454-17a9-4f1e-aa3131a786c4/mzaf_7486409815379739177.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -4323,7 +4508,8 @@
       "nocturnal",
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_199",
@@ -4332,7 +4518,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/06/4f/62064fa7-1299-7dff-abc4-94332de2a759/mzaf_16607738250509047252.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4346,7 +4532,8 @@
       "cinematic",
       "romantic",
       "euphoric"
-    ]
+    ],
+    "bpm": 86
   },
   {
     "id": "track_200",
@@ -4355,7 +4542,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/26/d3/b726d3ef-e861-635f-b34f-62c53bef88dc/mzaf_3966366613331131883.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -4368,7 +4555,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_201",
@@ -4377,7 +4565,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/c0/09/19c00987-f262-22b8-f79f-e9a63bad4e8e/mzaf_979401273789304499.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -4391,7 +4579,8 @@
       "neon_drenched",
       "euphoric",
       "nocturnal"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_202",
@@ -4400,7 +4589,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c5/df/a9c5df0d-4977-31b5-be9f-44a61e06f75b/mzaf_3305954919225427694.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -4413,7 +4602,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_203",
@@ -4422,7 +4612,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/c7/91/cf/c791cfb2-1dfe-3df8-c7d3-eac185931e92/mzaf_16442056743209483301.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4435,7 +4625,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_204",
@@ -4444,7 +4635,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/21/62/63/216263a7-3ecd-6a24-615a-f1dab6ab0d67/mzaf_17380723683767602117.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4458,7 +4649,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_205",
@@ -4467,7 +4659,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/16/32/4b1632ca-2fcc-ac74-d0f0-823b248093ba/mzaf_2320582927721443849.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4480,7 +4672,8 @@
     "mood_and_vibe": [
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_206",
@@ -4502,7 +4695,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_207",
@@ -4511,7 +4705,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/98/c9/7498c972-15df-e29f-3a57-1a2283f6fce6/mzaf_16562808992210687630.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4524,7 +4718,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_208",
@@ -4533,7 +4728,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/97/c7/49/97c7497a-594c-49dc-7b97-8bb8634b623e/mzaf_6330978759705286702.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence",
@@ -4546,7 +4741,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 99
   },
   {
     "id": "track_209",
@@ -4555,7 +4751,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/34/03/e6340345-255e-5429-defc-346d0b62e326/mzaf_8745545909993873786.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "glassy_dx7_fm"
@@ -4568,7 +4764,8 @@
       "euphoric",
       "romantic",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_210",
@@ -4577,7 +4774,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5e/1b/d45e1b8a-9628-5a2f-a605-5c2ac5be235b/mzaf_10720518036691292149.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -4588,7 +4785,8 @@
     "mood_and_vibe": [
       "euphoric",
       "romantic"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_211",
@@ -4597,7 +4795,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/3c/f9/063cf937-0db2-337f-5488-9c3631581097/mzaf_12093290339721772631.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -4610,7 +4808,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_212",
@@ -4619,7 +4818,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/8c/d8/fd8cd809-46e3-fcea-6a0e-9c699d166c69/mzaf_14508226677617744644.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence",
@@ -4633,7 +4832,8 @@
       "euphoric",
       "neon_drenched",
       "romantic"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_213",
@@ -4642,7 +4842,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/bb/53/3cbb53a8-5983-028f-455b-46f63be05937/mzaf_5556010050156978534.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence"
@@ -4654,7 +4854,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_214",
@@ -4663,7 +4864,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/5e/52/905e52af-da5b-a520-ee85-2633c84f0b81/mzaf_904666636504504502.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "brass_stabs",
       "arpeggiated_sequence"
@@ -4675,7 +4876,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_215",
@@ -4684,7 +4886,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/7b/3c/907b3cda-312b-4697-1cea-f4e1071f67da/mzaf_7524906220861059015.plus.aac.p.m4a",
     "subgenre": "italo_disco",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -4698,7 +4900,8 @@
       "nocturnal",
       "neon_drenched",
       "euphoric"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_216",
@@ -4721,7 +4924,8 @@
       "melancholic",
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 74
   },
   {
     "id": "track_217",
@@ -4730,7 +4934,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/33/c1/1633c176-905b-65f7-d9d9-7a6d891eb34c/mzaf_12632721472673642330.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "icy_string_machine",
       "warm_analog_pad"
@@ -4743,7 +4947,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_218",
@@ -4752,7 +4957,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/1d/37/311d379a-dbf9-42ae-755e-688ef1940cdf/mzaf_2038813087254239052.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence",
@@ -4766,7 +4971,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_219",
@@ -4775,7 +4981,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/1f/68/9c1f68c9-d75b-c079-1d66-e9efe7f1a436/mzaf_15164337533669839161.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine",
@@ -4789,7 +4995,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_220",
@@ -4798,7 +5005,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/b5/fe/38b5fe74-e21d-4ca1-594f-fd1d8ccda41f/mzaf_17418249581482203227.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -4811,7 +5018,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_221",
@@ -4833,7 +5041,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_222",
@@ -4855,7 +5064,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 112
   },
   {
     "id": "track_223",
@@ -4864,7 +5074,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/b1/6b/f0/b16bf075-f76e-64e6-2f9a-cb8e804d39e2/mzaf_407853500895874725.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence"
@@ -4877,7 +5087,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 215
   },
   {
     "id": "track_224",
@@ -4886,7 +5097,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/ff/13/20/ff13200c-9a15-ba10-3966-3d16f26bf05f/mzaf_2293618578462674380.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "icy_string_machine"
@@ -4899,7 +5110,8 @@
       "cold_detached",
       "anxious",
       "melancholic"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_225",
@@ -4908,7 +5120,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/52/8d/58528d70-7a41-b948-54b6-5865cc4c4052/mzaf_10426744885258470784.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence"
@@ -4921,7 +5133,8 @@
       "cold_detached",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_226",
@@ -4942,7 +5155,8 @@
     "mood_and_vibe": [
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_227",
@@ -4951,7 +5165,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/dd/ec/1fddec49-d27c-9b93-0862-b3da2a428627/mzaf_15356179574650903169.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence",
@@ -4965,7 +5179,8 @@
       "cold_detached",
       "nocturnal",
       "anxious"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_228",
@@ -4974,7 +5189,7 @@
     "year": 1980,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/53/bd/1053bdfc-342b-75b5-f2a8-b1cfa7aebbcb/mzaf_1720759681209370798.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence",
@@ -4988,7 +5203,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_229",
@@ -4997,7 +5213,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/0b/75/280b7516-ec1e-b1f2-3bc8-244b2ded74f2/mzaf_1795584150658537527.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5010,7 +5226,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_230",
@@ -5032,7 +5249,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 63
   },
   {
     "id": "track_231",
@@ -5054,7 +5272,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_232",
@@ -5063,7 +5282,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/ce/1a/0ace1aca-5fd2-b1b9-c693-bec86ce12ce6/mzaf_7478476376256741152.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -5076,7 +5295,8 @@
       "nocturnal",
       "cold_detached",
       "melancholic"
-    ]
+    ],
+    "bpm": 144
   },
   {
     "id": "track_233",
@@ -5099,7 +5319,8 @@
       "cold_detached",
       "nocturnal",
       "anxious"
-    ]
+    ],
+    "bpm": 108
   },
   {
     "id": "track_234",
@@ -5108,7 +5329,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ef/7e/3cef7e2f-8721-4bd7-4b95-d304f236c3a0/mzaf_12503102470688589831.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence",
@@ -5122,7 +5343,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_235",
@@ -5131,7 +5353,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/02/e6/7802e6ff-ec72-1ff0-7a67-b69af0cd09f9/mzaf_9337484774891860727.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -5144,7 +5366,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 78
   },
   {
     "id": "track_236",
@@ -5166,7 +5389,8 @@
       "cold_detached",
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 103
   },
   {
     "id": "track_237",
@@ -5175,7 +5399,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/99/1b/17991b3b-30de-a1e1-00fc-3a86afe74cfe/mzaf_3153281990912678083.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5188,7 +5412,8 @@
       "melancholic",
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_238",
@@ -5197,7 +5422,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/e4/f9/94e4f9b4-a1c2-05cc-c7e7-1de7286e931e/mzaf_7575108527283800904.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -5210,7 +5435,8 @@
       "cold_detached",
       "melancholic",
       "contemplative"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_239",
@@ -5219,7 +5445,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/88/00/828800ce-7fb6-b118-7f95-26289f27552d/mzaf_13828159807516980238.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "warm_analog_pad",
       "arpeggiated_sequence"
@@ -5232,7 +5458,8 @@
       "melancholic",
       "cold_detached",
       "nocturnal"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_240",
@@ -5241,7 +5468,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/32/c1/6032c1cb-04dd-6fc1-b0af-cfc6a9507b6c/mzaf_13787533106101239047.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence"
@@ -5254,7 +5481,8 @@
       "cold_detached",
       "nocturnal",
       "anxious"
-    ]
+    ],
+    "bpm": 161
   },
   {
     "id": "track_241",
@@ -5263,7 +5491,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/67/fd/9967fd58-c287-e3d4-9993-8617294fef80/mzaf_2363913213795245163.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5276,7 +5504,8 @@
       "melancholic",
       "cold_detached",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_242",
@@ -5298,7 +5527,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 52
   },
   {
     "id": "track_243",
@@ -5307,7 +5537,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/b3/0c/22b30cb3-31f6-f0a2-eb56-8088eb9cdcfe/mzaf_14421255481711683800.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5320,7 +5550,8 @@
       "cold_detached",
       "melancholic",
       "nocturnal"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_244",
@@ -5329,7 +5560,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/e9/d3/36e9d315-8303-4ae4-30b4-e3175df115b9/mzaf_4034958448843758547.plus.aac.p.m4a",
     "subgenre": "minimal_synth",
-    "tempo_energy": "slow_ambient",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5342,7 +5573,8 @@
       "melancholic",
       "cold_detached",
       "contemplative"
-    ]
+    ],
+    "bpm": 117
   },
   {
     "id": "track_245",
@@ -5351,7 +5583,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/78/bc/4b78bc41-2290-4056-60f5-5e11a5e88ef1/mzaf_3086758924580242567.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence"
@@ -5364,7 +5596,8 @@
       "nocturnal",
       "cold_detached",
       "anxious"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_246",
@@ -5388,7 +5621,8 @@
       "nocturnal",
       "cinematic",
       "anxious"
-    ]
+    ],
+    "bpm": 152
   },
   {
     "id": "track_247",
@@ -5410,7 +5644,8 @@
       "nocturnal",
       "cinematic",
       "euphoric"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_248",
@@ -5419,7 +5654,7 @@
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/7b/07/af7b07d3-9b0e-6122-09b0-6d4071eb1036/mzaf_9150606060908989189.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
       "icy_string_machine"
@@ -5432,7 +5667,8 @@
       "cinematic",
       "nocturnal",
       "melancholic"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_249",
@@ -5441,7 +5677,7 @@
     "year": 1985,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5f/c5/745fc521-c44b-20b0-8405-acc1a81a790a/mzaf_3403508922809568463.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "midtempo_groove",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "icy_string_machine",
       "warm_analog_pad"
@@ -5454,7 +5690,8 @@
       "nocturnal",
       "melancholic",
       "cold_detached"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_250",
@@ -5463,7 +5700,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/1a/33/131a3300-775f-bc0a-afb6-1f3594d20bdd/mzaf_14374424186871629141.plus.aac.p.m4a",
     "subgenre": "darkwave",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "icy_string_machine",
       "arpeggiated_sequence"
@@ -5476,7 +5713,8 @@
       "nocturnal",
       "melancholic",
       "cinematic"
-    ]
+    ],
+    "bpm": 86
   },
   {
     "id": "track_251",
@@ -5485,7 +5723,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/1f/04/df1f0434-93bd-cff8-5c9c-82bc4c6f0ce2/mzaf_14954033875438018232.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -5497,7 +5735,8 @@
       "melancholic",
       "anxious",
       "euphoric"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_252",
@@ -5506,7 +5745,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/bb/f9/96bbf92a-dd7b-08df-c112-9c3859e97a48/mzaf_12730275902688005071.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence"
@@ -5519,7 +5758,8 @@
       "euphoric",
       "anxious",
       "nocturnal"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_253",
@@ -5528,7 +5768,7 @@
     "year": 1984,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/f6/9a/b8f69a84-7a3e-dd85-12c8-4563046a6eed/mzaf_3901588004251388309.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "high_energy_club",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
@@ -5540,7 +5780,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_254",
@@ -5549,7 +5790,7 @@
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/24/9b/cf249b8e-a256-c3ce-943f-da6599013049/mzaf_18325681429268790491.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs",
@@ -5562,7 +5803,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 70
   },
   {
     "id": "track_255",
@@ -5584,7 +5826,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_256",
@@ -5605,7 +5848,8 @@
     "mood_and_vibe": [
       "euphoric",
       "nocturnal"
-    ]
+    ],
+    "bpm": 199
   },
   {
     "id": "track_257",
@@ -5627,7 +5871,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_258",
@@ -5648,7 +5893,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_259",
@@ -5669,7 +5915,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_260",
@@ -5690,7 +5937,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_261",
@@ -5711,7 +5959,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_262",
@@ -5720,7 +5969,7 @@
     "year": 1982,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/f8/b5/58f8b5fe-0b09-6407-0120-07e1d278379f/mzaf_8925513049354236334.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "high_energy_club",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -5732,7 +5981,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_263",
@@ -5741,7 +5991,7 @@
     "year": 1981,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/17/84/b71784ec-6fce-af6e-e4dc-69aa3aa5b018/mzaf_75040305025587131.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "high_energy_club",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence",
@@ -5754,7 +6004,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   },
   {
     "id": "track_264",
@@ -5775,7 +6026,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_265",
@@ -5784,7 +6036,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/6b/83/da6b834d-115a-dbc3-b9d4-71195def5c10/mzaf_16609172684769993156.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "high_energy_club",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
@@ -5797,7 +6049,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 123
   },
   {
     "id": "track_266",
@@ -5818,7 +6071,8 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 136
   },
   {
     "id": "track_267",
@@ -5827,7 +6081,7 @@
     "year": 1983,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/9a/23/cf9a2326-6d2b-4831-31da-cfeee7462884/mzaf_5352531156153249873.plus.aac.p.m4a",
     "subgenre": "hi_nrg",
-    "tempo_energy": "high_energy_club",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "rubbery_moog_bass",
@@ -5840,6 +6094,7 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched"
-    ]
+    ],
+    "bpm": 129
   }
 ]
