@@ -47,9 +47,36 @@ def load_tracks():
     with open("data/tracks.json", "r", encoding="utf-8") as file:
         return json.load(file)
 
+def fallback_keyword_vibe(prompt_text: str) -> VibeQuery:
+    text = prompt_text.lower()
+    subgenres = []
+    if "sophisti" in text:
+        subgenres.append("sophisti_pop")
+    if "italo" in text or "disco" in text or "europe" in text:
+        subgenres.append("italo_disco")
+    if "minimal" in text or "cold" in text or "berlin" in text:
+        subgenres.append("minimal_synth")
+    if "romantic" in text or "lush" in text:
+        subgenres.append("new_romantic")
+    if "dark" in text or "goth" in text:
+        subgenres.append("darkwave")
+    if "hi-nrg" in text or "energy" in text or "club" in text:
+        subgenres.append("hi_nrg")
+    if not subgenres or "synth" in text:
+        if "electropop" not in subgenres and len(subgenres) < 2:
+            subgenres.append("electropop")
+
+    return VibeQuery(
+        subgenres=subgenres[:2],
+        synth_timbres=["warm_analog_pad", "glassy_dx7_fm"],
+        drums_and_mix=["gated_reverb_snare", "crisp_linndrum"],
+        mood_and_vibe=["nocturnal", "neon_drenched"],
+        reasoning="Matched using deterministic local 1980s keyword parser while upstream LLM API was busy."
+    )
+
 def get_vibe(prompt_text: str, current_vibe=None):
     client = genai.Client()
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             response = client.models.generate_content(
                 model="gemini-3.5-flash-lite",
@@ -62,8 +89,9 @@ def get_vibe(prompt_text: str, current_vibe=None):
             )
             return VibeQuery.model_validate_json(response.text)
         except Exception:
-            time.sleep(2)
-    return current_vibe
+            time.sleep(1.5)
+    return current_vibe if current_vibe is not None else fallback_keyword_vibe(prompt_text)
+
 
 def pick_next_track(tracks, vibe, played_ids):
     scored = []
