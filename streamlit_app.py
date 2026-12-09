@@ -113,59 +113,60 @@ def get_vibe(prompt_text: str, current_vibe=None):
     return fallback_keyword_vibe(prompt_text)
 
 def pick_next_track(tracks, vibe, played_ids, recent_artists):
-    def score_candidates(strict_tempo: bool, strict_artist: bool):
-        scored = []
-        slow_moods = {"contemplative", "melancholic", "cold_detached"}
-        fast_moods = {"euphoric", "neon_drenched"}
+    slow_moods = {"contemplative", "melancholic", "cold_detached"}
+    fast_moods = {"euphoric", "neon_drenched"}
 
+    def is_tempo_compatible(track_tempo: str) -> bool:
+        if vibe.tempo_energy == "slow_ambient":
+            return track_tempo == "slow_ambient"
+        elif vibe.tempo_energy in ["upbeat_dance", "high_energy_club"]:
+            return track_tempo in ["upbeat_dance", "high_energy_club"]
+        else:
+            # midtempo_groove excludes slow_ambient ballads
+            return track_tempo != "slow_ambient"
+
+    def score_candidates(ignore_played: bool, strict_artist: bool):
+        scored = []
         for track in tracks:
-            if track["id"] in played_ids:
+            if not ignore_played and track["id"] in played_ids:
+                continue
+
+            track_tempo = track.get("tempo_energy", "midtempo_groove")
+            # STRICT TEMPO LOCK: Never cross fast and slow tracks!
+            if not is_tempo_compatible(track_tempo):
                 continue
 
             if strict_artist and track["artist"].lower() in [a.lower() for a in recent_artists[-3:]]:
                 continue
 
-            track_tempo = track.get("tempo_energy", "midtempo_groove")
-
-            if strict_tempo and vibe.tempo_energy == "slow_ambient":
-                if track_tempo != "slow_ambient":
-                    continue
-
-            if strict_tempo and vibe.tempo_energy in ["upbeat_dance", "high_energy_club"]:
-                if track_tempo not in ["upbeat_dance", "high_energy_club"]:
-                    continue
-
-            if strict_tempo and vibe.tempo_energy == "midtempo_groove":
-                if track_tempo == "slow_ambient":
-                    continue
-
             score = 0
             if track_tempo == vibe.tempo_energy:
-                score += 6
+                score += 10
             if track["subgenre"] in vibe.subgenres:
-                score += 3
-            score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 2
-            score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 2
+                score += 4
 
             track_moods = set(track["mood_and_vibe"])
             vibe_moods = set(vibe.mood_and_vibe)
-            score += len(track_moods & vibe_moods) * 2
-            if (vibe_moods & slow_moods) and (track_moods & fast_moods):
-                score -= 5
-            if (vibe_moods & fast_moods) and (track_moods & slow_moods):
-                score -= 5
+            score += len(track_moods & vibe_moods) * 4
 
-            # Tiny random tie-breaker so identical scores rotate naturally
+            if (vibe_moods & slow_moods) and (track_moods & fast_moods):
+                score -= 12
+            if (vibe_moods & fast_moods) and (track_moods & slow_moods):
+                score -= 12
+
+            score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 1
+            score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 1
             score += random.uniform(0, 0.5)
             scored.append((score, track))
         return scored
 
-    for strict_t, strict_a in [(True, True), (True, False), (False, True), (False, False)]:
-        candidates = score_candidates(strict_t, strict_a)
+    for ignore_p, strict_a in [(False, True), (False, False), (True, True), (True, False)]:
+        candidates = score_candidates(ignore_p, strict_a)
         if candidates:
             candidates.sort(key=lambda x: x[0], reverse=True)
             return candidates[0][1]
     return None
+
 
 # 3. Web App UI Setup
 st.set_page_config(page_title="80s Synth-Pop Vibe Radio", page_icon="🎹")
