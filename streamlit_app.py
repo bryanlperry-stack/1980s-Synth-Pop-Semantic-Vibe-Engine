@@ -238,11 +238,11 @@ if st.session_state.current_track and st.session_state.current_vibe:
     if track.get("preview_url"):
         st.audio(track["preview_url"])
 
-        with st.expander("See AI Sonic Translation & Reasoning", expanded=True):
-        st.write(f"**Target Subgenres:** {vibe.subgenres}")
-        st.write(f"**Target Pacing & Mood:** `{vibe.tempo_energy}` | {vibe.mood_and_vibe}")
-        st.write(f"**Target Hardware:** {vibe.synth_timbres} + {vibe.drums_and_mix}")
-        st.write(f"**Reasoning:** {vibe.reasoning}")
+    with st.expander("See AI Sonic Translation & Reasoning", expanded=True):
+    st.write(f"**Target Subgenres:** {vibe.subgenres}")
+    st.write(f"**Target Pacing & Mood:** `{vibe.tempo_energy}` | {vibe.mood_and_vibe}")
+    st.write(f"**Target Hardware:** {vibe.synth_timbres} + {vibe.drums_and_mix}")
+    st.write(f"**Reasoning:** {vibe.reasoning}")
 
     col1, col2, col3 = st.columns(3)
 
