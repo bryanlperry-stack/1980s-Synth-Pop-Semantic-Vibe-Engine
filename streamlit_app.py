@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
 
-# 1. Load API Key (works both locally via .env and online via Streamlit Secrets)
+# 1. Load API Key
 if "GEMINI_API_KEY" in st.secrets:
     os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
 elif os.path.exists(".env"):
@@ -15,7 +15,6 @@ elif os.path.exists(".env"):
         for line in f:
             if line.startswith("GEMINI_API_KEY="):
                 os.environ["GEMINI_API_KEY"] = line.strip().split("=", 1)[1]
-
 
 # 2. Controlled Vocabulary Schema
 Subgenre = Literal[
@@ -32,11 +31,15 @@ DrumAndMix = Literal[
 ]
 Mood = Literal[
     "nocturnal", "melancholic", "euphoric", "cold_detached",
-    "neon_drenched", "cinematic", "anxious", "romantic"
+    "neon_drenched", "cinematic", "anxious", "romantic", "contemplative"
+]
+TempoEnergy = Literal[
+    "slow_ambient", "midtempo_groove", "upbeat_dance", "high_energy_club"
 ]
 
 class VibeQuery(BaseModel):
     subgenres: List[Subgenre] = Field(min_length=1, max_length=2)
+    tempo_energy: TempoEnergy
     synth_timbres: List[SynthTimbre] = Field(min_length=1, max_length=3)
     drums_and_mix: List[DrumAndMix] = Field(min_length=1, max_length=3)
     mood_and_vibe: List[Mood] = Field(min_length=1, max_length=3)
@@ -60,17 +63,27 @@ def fallback_keyword_vibe(prompt_text: str) -> VibeQuery:
         subgenres.append("new_romantic")
     if "dark" in text or "goth" in text:
         subgenres.append("darkwave")
-    if "hi-nrg" in text or "energy" in text or "club" in text:
+    if "hi-nrg" in text or "club" in text:
         subgenres.append("hi_nrg")
     if not subgenres or "synth" in text:
         if "electropop" not in subgenres and len(subgenres) < 2:
             subgenres.append("electropop")
 
+    tempo = "midtempo_groove"
+    moods = ["nocturnal", "neon_drenched"]
+    if any(w in text for w in ["slow", "contemplative", "sad", "melanchol", "ambient", "ballad", "chill"]):
+        tempo = "slow_ambient"
+        moods = ["contemplative", "melancholic"]
+    elif any(w in text for w in ["fast", "dance", "disco", "party", "upbeat", "energy"]):
+        tempo = "upbeat_dance"
+        moods = ["euphoric", "neon_drenched"]
+
     return VibeQuery(
         subgenres=subgenres[:2],
+        tempo_energy=tempo,
         synth_timbres=["warm_analog_pad", "glassy_dx7_fm"],
         drums_and_mix=["gated_reverb_snare", "crisp_linndrum"],
-        mood_and_vibe=["nocturnal", "neon_drenched"],
+        mood_and_vibe=moods,
         reasoning="Matched using deterministic local 1980s keyword parser while upstream LLM API was busy."
     )
 
@@ -84,7 +97,7 @@ def get_vibe(prompt_text: str, current_vibe=None):
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=VibeQuery,
-                    temperature=0.2,
+                    temperature=0.1,
                 ),
             )
             return VibeQuery.model_validate_json(response.text)
@@ -92,18 +105,45 @@ def get_vibe(prompt_text: str, current_vibe=None):
             time.sleep(1.5)
     return current_vibe if current_vibe is not None else fallback_keyword_vibe(prompt_text)
 
-
-def pick_next_track(tracks, vibe, played_ids):
+def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
+    if recent_artists is None:
+        recent_artists = []
     scored = []
+    slow_moods = {"contemplative", "melancholic", "cold_detached"}
+    fast_moods = {"euphoric", "neon_drenched"}
+
     for track in tracks:
         if track["id"] in played_ids:
             continue
         score = 0
+
+        # Artist separation: heavily penalize artists played in the last 2 tracks
+        if track["artist"].lower() in [a.lower() for a in recent_artists[-2:]]:
+            score -= 15
+
+        # 1. Tempo & Energy matching
+        track_tempo = track.get("tempo_energy", "midtempo_groove")
+        if track_tempo == vibe.tempo_energy:
+            score += 5
+        elif (vibe.tempo_energy == "slow_ambient" and track_tempo in ["upbeat_dance", "high_energy_club"]) or \
+             (vibe.tempo_energy in ["upbeat_dance", "high_energy_club"] and track_tempo == "slow_ambient"):
+            score -= 6
+
+        # 2. Subgenre matching
         if track["subgenre"] in vibe.subgenres:
             score += 3
+
+        # 3. Hardware & Mix overlap
         score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 2
         score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 2
-        score += len(set(track["mood_and_vibe"]) & set(vibe.mood_and_vibe)) * 1
+
+        # 4. Mood overlap + Mood clash penalty
+        track_moods = set(track["mood_and_vibe"])
+        vibe_moods = set(vibe.mood_and_vibe)
+        score += len(track_moods & vibe_moods) * 2
+        if (vibe_moods & slow_moods) and (track_moods & fast_moods):
+            score -= 4
+
         scored.append((score, track))
     if not scored:
         return None
@@ -117,9 +157,9 @@ st.caption("Semantic Vibe Search & Rolling Queue powered by Gemini + Constrained
 
 tracks = load_tracks()
 
-# Initialize session state
 for key, default in [
     ("played_ids", set()),
+    ("recent_artists", []),
     ("liked", []),
     ("skipped", []),
     ("current_vibe", None),
@@ -129,52 +169,51 @@ for key, default in [
     if key not in st.session_state:
         st.session_state[key] = default
 
-# Prompt Input Bar
 prompt_input = st.text_input(
     "Describe your 80s synth-pop vibe:",
-    placeholder="e.g., European 80s discotheque, or both sophisti-pop and synth-pop"
+    placeholder="e.g., slow contemplative synth pop, or European 80s discotheque"
 )
 
 if st.button("Start Rolling Radio", type="primary") and prompt_input:
     st.session_state.prompt = prompt_input
-    with st.spinner("Translating vibe into 1980s studio hardware tags..."):
+    with st.spinner("Translating vibe into 1980s studio hardware & tempo tags..."):
         full_prompt = (
             f"Translate this music vibe into 1980s synth-pop sonic tags: '{prompt_input}'. "
-            f"If the user asks for a blend of two styles, include both in subgenres."
+            f"Pay strict attention to tempo_energy (e.g. 'slow contemplative' must map to 'slow_ambient' "
+            f"and 'contemplative'/'melancholic'). Include up to 2 subgenres if blended."
         )
         vibe = get_vibe(full_prompt)
-        if vibe is None:
-            st.warning("Google's AI server is temporarily busy (503). Please click 'Start Rolling Radio' again in a few seconds!")
-        else:
-            st.session_state.current_vibe = vibe
-            next_t = pick_next_track(tracks, vibe, st.session_state.played_ids)
-            if not next_t:
-                st.session_state.played_ids.clear()
-                next_t = pick_next_track(tracks, vibe, st.session_state.played_ids)
-            if next_t:
-                st.session_state.played_ids.add(next_t["id"])
-                st.session_state.current_track = next_t
+        st.session_state.current_vibe = vibe
+        next_t = pick_next_track(tracks, vibe, st.session_state.played_ids, st.session_state.recent_artists)
+        if not next_t:
+            st.session_state.played_ids.clear()
+            next_t = pick_next_track(tracks, vibe, st.session_state.played_ids, st.session_state.recent_artists)
+        if next_t:
+            st.session_state.played_ids.add(next_t["id"])
+            st.session_state.recent_artists.append(next_t["artist"])
+            st.session_state.current_track = next_t
 
-
-# Display Now Playing Card & Rolling Controls
 if st.session_state.current_track and st.session_state.current_vibe:
     track = st.session_state.current_track
     vibe = st.session_state.current_vibe
 
     st.divider()
     st.subheader(f"Now Playing: {track['artist']} — {track['title']} ({track['year']})")
-    st.markdown(f"**Subgenre:** `{track['subgenre']}` | **Synths:** `{', '.join(track['synth_timbres'])}` | **Mix:** `{', '.join(track['drums_and_mix'])}`")
+    st.markdown(
+        f"**Subgenre:** `{track['subgenre']}` | **Pacing:** `{track.get('tempo_energy', 'N/A')}` | "
+        f"**Mood:** `{', '.join(track['mood_and_vibe'])}`"
+    )
+    st.markdown(f"**Synths:** `{', '.join(track['synth_timbres'])}` | **Mix:** `{', '.join(track['drums_and_mix'])}`")
     
-    # Playable 30-second Apple preview player!
     if track.get("preview_url"):
         st.audio(track["preview_url"])
 
     with st.expander("See AI Sonic Translation & Reasoning"):
         st.write(f"**Target Subgenres:** {vibe.subgenres}")
+        st.write(f"**Target Pacing & Mood:** `{vibe.tempo_energy}` | {vibe.mood_and_vibe}")
         st.write(f"**Target Hardware:** {vibe.synth_timbres} + {vibe.drums_and_mix}")
         st.write(f"**Reasoning:** {vibe.reasoning}")
 
-    # Rolling Queue Buttons
     col1, col2, col3 = st.columns(3)
     
     def advance_queue(refresh_ai: bool):
@@ -186,11 +225,12 @@ if st.session_state.current_track and st.session_state.current_vibe:
                 fb += f" User skipped: {', '.join(st.session_state.skipped[-3:])}."
             full_p = f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'.{fb}"
             st.session_state.current_vibe = get_vibe(full_p, st.session_state.current_vibe)
-        next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids)
+        next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
         if not next_t:
             st.session_state.played_ids.clear()
-            next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids)
+            next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
         st.session_state.played_ids.add(next_t["id"])
+        st.session_state.recent_artists.append(next_t["artist"])
         st.session_state.current_track = next_t
         st.rerun()
 
