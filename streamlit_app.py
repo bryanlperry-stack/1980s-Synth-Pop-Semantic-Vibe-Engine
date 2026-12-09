@@ -107,6 +107,23 @@ def get_vibe(prompt_text: str, current_vibe=None):
 def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
     if recent_artists is None:
         recent_artists = []
+        for track in tracks:
+            if track["id"] in played_ids:
+                continue
+
+            track_tempo = track.get("tempo_energy", "midtempo_groove")
+
+            # HARD FILTER 1: User wants slow_ambient -> block fast/dance tracks
+            if strict_tempo and vibe.tempo_energy == "slow_ambient":
+                if track_tempo in ["upbeat_dance", "high_energy_club"]:
+                    continue
+
+            # HARD FILTER 2: Any non-slow request strictly blocks slow_ambient ballads
+            if strict_tempo and vibe.tempo_energy != "slow_ambient":
+                if track_tempo == "slow_ambient":
+                    continue
+
+            score = 0
 
     def score_candidates(strict_tempo: bool):
         scored = []
