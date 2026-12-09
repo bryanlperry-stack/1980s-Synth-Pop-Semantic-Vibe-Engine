@@ -9,11 +9,11 @@
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "rubbery_moog_bass",
-      "warm_analog_pad"
+      "brass_stabs"
     ],
     "drums_and_mix": [
-      "crisp_linndrum",
-      "minimal_808"
+      "minimal_808",
+      "dry_claustrophobic"
     ],
     "mood_and_vibe": [
       "nocturnal",
@@ -43,31 +43,98 @@
   },
   {
     "id": "track_003",
-    "title": "Bizarre Love Triangle",
-    "artist": "New Order",
-    "year": 1986,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/1d/62/fe1d62bd-f1f0-6293-20f0-a20d436e0e69/mzaf_4982129497529076018.plus.aac.p.m4a",
+    "title": "Never Let Me Down Again",
+    "artist": "Depeche Mode",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/f1/ee/c6f1ee48-318c-057f-5477-a3fd42d776e3/mzaf_301378208729202563.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_004",
+    "title": "People Are People",
+    "artist": "Depeche Mode",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/ed/46/6fed4623-976e-6b7d-2996-dd3a62caef73/mzaf_15593282871376453466.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_005",
+    "title": "Strangelove",
+    "artist": "Depeche Mode",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/73/02/ea73024c-09ab-4b13-3559-e3547a6172f2/mzaf_5246845638976796738.plus.aac.p.m4a",
     "subgenre": "electropop",
     "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_006",
+    "title": "Everything Counts",
+    "artist": "Depeche Mode",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/c4/19/60c4193e-a03a-460c-40ce-dc9bcb8d41f5/mzaf_15340001235870139489.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "arpeggiated_sequence",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "drenched_chorus"
+      "dry_claustrophobic"
     ],
     "mood_and_vibe": [
-      "euphoric",
-      "melancholic"
+      "cold_detached",
+      "anxious",
+      "nocturnal"
     ]
   },
   {
-    "id": "track_004",
-    "title": "Age of Consent",
+    "id": "track_007",
+    "title": "Bizarre Love Triangle",
     "artist": "New Order",
-    "year": 1983,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/8c/7e/ca8c7e67-4f4f-360e-8160-096c3098ba0c/mzaf_6673888955313460995.plus.aac.p.m4a",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/1d/62/fe1d62bd-f1f0-6293-20f0-a20d436e0e69/mzaf_4982129497529076018.plus.aac.p.m4a",
     "subgenre": "electropop",
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
@@ -85,17 +152,125 @@
     ]
   },
   {
-    "id": "track_005",
+    "id": "track_008",
+    "title": "Age of Consent",
+    "artist": "New Order",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/8c/7e/ca8c7e67-4f4f-360e-8160-096c3098ba0c/mzaf_6673888955313460995.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_009",
+    "title": "True Faith",
+    "artist": "New Order",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/f4/c39cf490-f85f-a32b-9b33-ee8f9d9b5ce7/mzaf_7233133011223543754.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "euphoric",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_010",
+    "title": "Regret",
+    "artist": "New Order",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/8a/a2/548aa212-113d-8db7-e255-af735717c445/mzaf_469121601614796250.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_011",
+    "title": "Temptation",
+    "artist": "New Order",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/63/9c/3f639c97-b936-9a95-34b4-0cd080841da3/mzaf_12391561037373582379.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_012",
+    "title": "Ceremony",
+    "artist": "New Order",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/b5/a8/47b5a8c2-f214-4bdf-732d-7bedd5130465/mzaf_17679658174289074261.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "icy_string_machine",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "nocturnal",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_013",
     "title": "West End Girls",
     "artist": "Pet Shop Boys",
     "year": 1986,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/90/09/b5900978-bbfb-7e6c-93d8-0fe4713211da/mzaf_16813858284806810472.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
+    "subgenre": "electropop",
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "glassy_dx7_fm",
-      "warm_analog_pad",
-      "arpeggiated_sequence"
+      "rubbery_moog_bass",
+      "brass_stabs"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
@@ -108,11 +283,56 @@
     ]
   },
   {
-    "id": "track_006",
+    "id": "track_014",
     "title": "Always On My Mind",
     "artist": "Pet Shop Boys",
     "year": 1987,
     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/15/55/aa155583-007f-760e-6cef-42fb2af38670/mzaf_8556341375557824286.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_015",
+    "title": "It's a Sin",
+    "artist": "Pet Shop Boys",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/59/69/0559699e-747a-4fc6-6cef-60b35a632d92/mzaf_4015679991296459537.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_016",
+    "title": "What Have I Done to Deserve This?",
+    "artist": "Pet Shop Boys",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/45/4d/55454d6f-602d-83bf-061b-daaf89b80de4/mzaf_5042943077816388400.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
@@ -122,16 +342,60 @@
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "drenched_chorus"
+      "gated_reverb_snare"
     ],
     "mood_and_vibe": [
       "melancholic",
       "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_017",
+    "title": "Opportunities",
+    "artist": "Pet Shop Boys",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/1b/3f/281b3fd8-34f7-4651-9b4f-5fb4714bdb06/mzaf_14073147437386582090.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_018",
+    "title": "Love Comes Quickly",
+    "artist": "Pet Shop Boys",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/ed/58/24ed58c3-c72e-53f3-6544-bfcd58257773/mzaf_11352091856160930068.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "melancholic",
       "nocturnal"
     ]
   },
   {
-    "id": "track_007",
+    "id": "track_019",
     "title": "Everybody Wants to Rule the World",
     "artist": "Tears for Fears",
     "year": 1985,
@@ -140,7 +404,6 @@
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
-      "arpeggiated_sequence",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
@@ -149,12 +412,12 @@
     ],
     "mood_and_vibe": [
       "contemplative",
-      "cinematic",
-      "melancholic"
+      "melancholic",
+      "cinematic"
     ]
   },
   {
-    "id": "track_008",
+    "id": "track_020",
     "title": "Head Over Heels",
     "artist": "Tears for Fears",
     "year": 1985,
@@ -175,7 +438,224 @@
     ]
   },
   {
-    "id": "track_009",
+    "id": "track_021",
+    "title": "Shout",
+    "artist": "Tears for Fears",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "anxious",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_022",
+    "title": "Mad World",
+    "artist": "Tears for Fears",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/3b/95/d93b9502-7e36-5b19-7e90-98470594f03b/mzaf_4092690967393759028.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_023",
+    "title": "Sowing the Seeds of Love",
+    "artist": "Tears for Fears",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/fa/65/7efa650f-f0a7-0bb1-f591-24ff9bc0d639/mzaf_13124194847407858804.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_024",
+    "title": "Woman In Chains",
+    "artist": "Tears for Fears",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/55/29/085529c3-ebe7-9090-1fa7-dd3d12ef4163/mzaf_17867040194221463802.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_025",
+    "title": "Human",
+    "artist": "The Human League",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/36/c9/3536c9ec-a69e-577a-df5b-847ad6fd5c3d/mzaf_18036125810722301057.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_026",
+    "title": "Don't You Want Me",
+    "artist": "The Human League",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bd/8f/fbbd8f96-b30d-40f6-c91a-7668330390bb/mzaf_5831637823041295870.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "neon_drenched",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_027",
+    "title": "",
+    "artist": "The Human League",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/b3/7a/a0b37a71-b5ba-d093-728b-7a8492fa715b/mzaf_14796333547903061695.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_028",
+    "title": "Love Action",
+    "artist": "The Human League",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b2/5c/cdb25cc4-b5ec-a6e7-fea0-925fcb2bf558/mzaf_4928075910867785607.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_029",
+    "title": "Mirror Man",
+    "artist": "The Human League",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/15/4e/10154e56-2228-ab0c-0f18-54957623ad80/mzaf_14379489038632448071.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_030",
+    "title": "The Things That Dreams Are Made Of",
+    "artist": "The Human League",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/c6/3a/e7c63a1e-3f97-b686-2627-0e5b9ce7752f/mzaf_14498490068593998308.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_031",
     "title": "Tainted Love",
     "artist": "Soft Cell",
     "year": 1981,
@@ -184,6 +664,7 @@
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "arpeggiated_sequence",
+      "rubbery_moog_bass",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
@@ -191,12 +672,13 @@
       "dry_claustrophobic"
     ],
     "mood_and_vibe": [
+      "nocturnal",
       "cold_detached",
-      "nocturnal"
+      "anxious"
     ]
   },
   {
-    "id": "track_010",
+    "id": "track_032",
     "title": "Where Did Our Love Go?",
     "artist": "Soft Cell",
     "year": 1981,
@@ -212,17 +694,105 @@
       "dry_claustrophobic"
     ],
     "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_033",
+    "title": "Tainted Love / Where Did Our Love Go?",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/6f/cb/a46fcb1a-d9c1-a182-9d95-49e5fb9f4a8b/mzaf_12522851200370779650.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
       "nocturnal",
       "cold_detached",
       "anxious"
     ]
   },
   {
-    "id": "track_011",
+    "id": "track_034",
+    "title": "Say Hello, Wave Goodbye",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b2/c7/04b2c7f8-81fb-68ad-193e-241afb46cba2/mzaf_12964071310728081785.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_035",
+    "title": "Tainted Love / Where Did Our Love Go",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/8a/30/048a30a8-d111-3edf-7d50-ee9c94e8eeef/mzaf_17528551483375383786.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_036",
+    "title": "Memorabilia",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1f/6b/601f6bc2-a5a1-a55b-10bc-a9ed2d4ab20e/mzaf_12802613921208009441.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_037",
     "title": "Let Me Go",
     "artist": "Heaven 17",
     "year": 1982,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/bc/d1/f6bcd1a7-f1d9-ff06-ff08-1741c660c3d1/mzaf_8463841059654557893.plus.aac.p.m4a",
+    "preview_url": "",
     "subgenre": "electropop",
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
@@ -231,19 +801,62 @@
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "gated_reverb_snare"
+      "dry_claustrophobic"
     ],
     "mood_and_vibe": [
-      "nocturnal",
-      "cold_detached"
+      "cold_detached",
+      "nocturnal"
     ]
   },
   {
-    "id": "track_012",
+    "id": "track_038",
+    "title": "",
+    "artist": "Heaven 17",
+    "year": 1981,
+    "preview_url": "",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_039",
     "title": "Temptation",
     "artist": "Heaven 17",
-    "year": 1982,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/a9/8f/d3a98fab-d7fb-6b38-75e9-46f2144ab47f/mzaf_10839392907603597668.plus.aac.p.m4a",
+    "year": 1983,
+    "preview_url": "",
+    "subgenre": "electropop",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_040",
+    "title": "Penthouse and Pavement",
+    "artist": "Heaven 17",
+    "year": 1986,
+    "preview_url": "",
     "subgenre": "electropop",
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
@@ -256,13 +869,55 @@
       "gated_reverb_snare"
     ],
     "mood_and_vibe": [
-      "euphoric",
-      "neon_drenched",
-      "nocturnal"
+      "nocturnal",
+      "cold_detached",
+      "neon_drenched"
     ]
   },
   {
-    "id": "track_013",
+    "id": "track_041",
+    "title": "Who'll Stop the Rain",
+    "artist": "Heaven 17",
+    "year": 1983,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_042",
+    "title": "Play to Win",
+    "artist": "Heaven 17",
+    "year": 1981,
+    "preview_url": "",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_043",
     "title": "A Little Respect",
     "artist": "Erasure",
     "year": 1988,
@@ -271,21 +926,18 @@
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
-      "arpeggiated_sequence",
       "brass_stabs"
     ],
     "drums_and_mix": [
-      "crisp_linndrum",
-      "drenched_chorus"
+      "crisp_linndrum"
     ],
     "mood_and_vibe": [
       "euphoric",
-      "romantic",
-      "neon_drenched"
+      "romantic"
     ]
   },
   {
-    "id": "track_014",
+    "id": "track_044",
     "title": "Chains of Love",
     "artist": "Erasure",
     "year": 1988,
@@ -302,61 +954,61 @@
     ],
     "mood_and_vibe": [
       "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_045",
+    "title": "Oh L'Amour",
+    "artist": "Erasure",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/db/1b/dfdb1ba1-07ad-2181-efb3-4ffa16fce0f8/mzaf_10582952899753854794.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
       "neon_drenched",
       "romantic"
     ]
   },
   {
-    "id": "track_015",
-    "title": "The Downtown Lights",
-    "artist": "The Blue Nile",
+    "id": "track_046",
+    "title": "Victim of Love",
+    "artist": "Erasure",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/d9/94/23d994ce-8499-a95d-74da-758aa1c39784/mzaf_13084422113694871541.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_047",
+    "title": "Stop!",
+    "artist": "Erasure",
     "year": 1989,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/6b/dc/836bdc62-baac-0ed6-f3ec-35e064badbf0/mzaf_4839048764515392820.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
-    "synth_timbres": [
-      "warm_analog_pad",
-      "glassy_dx7_fm"
-    ],
-    "drums_and_mix": [
-      "drenched_chorus"
-    ],
-    "mood_and_vibe": [
-      "nocturnal",
-      "melancholic",
-      "cinematic"
-    ]
-  },
-  {
-    "id": "track_016",
-    "title": "Tinseltown in the Rain",
-    "artist": "The Blue Nile",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/84/c7/3884c73f-2e8b-3aa3-fc96-8449f5e179a6/mzaf_13757292914009613234.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
-    "synth_timbres": [
-      "warm_analog_pad",
-      "glassy_dx7_fm"
-    ],
-    "drums_and_mix": [
-      "drenched_chorus",
-      "crisp_linndrum"
-    ],
-    "mood_and_vibe": [
-      "nocturnal",
-      "romantic",
-      "cinematic"
-    ]
-  },
-  {
-    "id": "track_017",
-    "title": "Perfect Way",
-    "artist": "Scritti Politti",
-    "year": 1985,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/c0/89/53c08947-0ea5-2c34-9917-411c9f40cac7/mzaf_9402211928152416534.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/59/4d/8b594d3e-63d3-da0f-2aa9-e59e6756790f/mzaf_3487863704237118807.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "brass_stabs"
@@ -365,20 +1017,21 @@
       "crisp_linndrum"
     ],
     "mood_and_vibe": [
-      "contemplative",
-      "romantic"
+      "euphoric",
+      "neon_drenched"
     ]
   },
   {
-    "id": "track_018",
-    "title": "Wood Beez",
-    "artist": "Scritti Politti",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/1e/f0/7d1ef0ca-9ac1-7118-54cb-f26ba9caeca3/mzaf_14707649063993538945.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "midtempo_groove",
+    "id": "track_048",
+    "title": "Blue Savannah",
+    "artist": "Erasure",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/5d/4b/575d4bfb-8875-14eb-74c5-da770e83338d/mzaf_13002236664683751943.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
+      "arpeggiated_sequence",
       "warm_analog_pad"
     ],
     "drums_and_mix": [
@@ -386,16 +1039,214 @@
       "drenched_chorus"
     ],
     "mood_and_vibe": [
-      "contemplative",
+      "euphoric",
+      "romantic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_049",
+    "title": "Sweet Dreams",
+    "artist": "Eurythmics",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/17/68/ea1768a9-6694-726c-822b-b7b8426dd1d9/mzaf_4644512732711988042.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_050",
+    "title": "Would I Lie to You?",
+    "artist": "Eurythmics",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/00/5e/58005e51-1163-8609-1611-10fa3dff8e66/mzaf_1860016130774626031.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_051",
+    "title": "Love Is a Stranger",
+    "artist": "Eurythmics",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/62/9c/d4629c9b-b011-26fe-3bcf-8b67223531f0/mzaf_18301117912980313249.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_052",
+    "title": "There Must Be an Angel",
+    "artist": "Eurythmics",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/c2/b4/90c2b40d-71d8-c1a3-a0e2-cf59c75a5a53/mzaf_7402881944782383558.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
       "romantic"
     ]
   },
   {
-    "id": "track_019",
-    "title": "Wishful Thinking",
-    "artist": "China Crisis",
+    "id": "track_053",
+    "title": "Winter Wonderland",
+    "artist": "Eurythmics",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/51/8f/e3518f34-13b4-796c-f943-ff10efbad41c/mzaf_7190606827071055178.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_054",
+    "title": "We Are Glass",
+    "artist": "Gary Numan",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/e8/39/4ce83930-c339-a448-141d-dcb77c44d000/mzaf_16994534241031261798.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_055",
+    "title": "Telekon",
+    "artist": "Gary Numan",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/b3/67/72b36778-a19b-939b-c0b0-04c27845464e/mzaf_1033085561391967299.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_056",
+    "title": "We Take Mystery",
+    "artist": "Gary Numan",
     "year": 1982,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/da/c9/6ddac908-51c5-985d-f6e1-967bab49050b/mzaf_15344952758161236887.plus.aac.p.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/11/d5/1a11d5b1-a7bd-ed8b-d781-a180d1a5c670/mzaf_14294825778864479275.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_057",
+    "title": "I Die: You Die",
+    "artist": "Gary Numan",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/63/70/be6370bb-a582-75f6-565c-61f257de9c70/mzaf_2197995436629206379.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_058",
+    "title": "No One Is To Blame",
+    "artist": "Howard Jones",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/99/76/df997638-87b7-daac-b0ed-59a50eee951a/mzaf_15859020045805298129.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
     "tempo_energy": "slow_ambient",
     "synth_timbres": [
@@ -412,15 +1263,56 @@
     ]
   },
   {
-    "id": "track_020",
-    "title": "Arizona Sky",
-    "artist": "China Crisis",
-    "year": 1986,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/33/dd/ae33dd1f-b05e-ca0b-a2f4-c3cd52d583fd/mzaf_2265654042816059891.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
+    "id": "track_059",
+    "title": "Things Can Only Get Better",
+    "artist": "Howard Jones",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/44/35/2844356e-d8bf-4a70-17ce-01a2d922815f/mzaf_11939320936481999710.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_060",
+    "title": "Everlasting Love",
+    "artist": "Howard Jones",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/8b/ff/bd8bffae-c3dd-6c48-a100-b1239b2fc625/mzaf_8734834361235708506.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_061",
+    "title": "What Is Love?",
+    "artist": "Howard Jones",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/c8/30/a0c83026-909f-c8d3-8c44-0d082b944c48/mzaf_5063635919129440106.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
@@ -428,18 +1320,737 @@
       "drenched_chorus"
     ],
     "mood_and_vibe": [
+      "euphoric",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_062",
+    "title": "Life In One Day",
+    "artist": "Howard Jones",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/c0/9f/12c09f7a-523f-6526-0bcb-2eacad006d18/mzaf_14916240009746884755.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_063",
+    "title": "Like To Get To Know You Well",
+    "artist": "Howard Jones",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/de/d5/7dded50e-40e7-e7de-d895-73b4a962552d/mzaf_5064345565429997014.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_064",
+    "title": "She Blinded Me With Science",
+    "artist": "Thomas Dolby",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/f2/8b/5cf28bcd-ebb7-1639-9fa8-90089a344c97/mzaf_17407853977298774232.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "orchestra_hit"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_065",
+    "title": "Hyperactive!",
+    "artist": "Thomas Dolby",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/5f/1e/605f1eab-6ffb-44a8-7680-4b0ef2b6744b/mzaf_10353514173388885152.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_066",
+    "title": "One of Our Submarines",
+    "artist": "Thomas Dolby",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/ad/08/17ad083d-e855-4c86-1cd6-61398df1e925/mzaf_14640517135923428305.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
       "contemplative",
-      "melancholic",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_067",
+    "title": "Europa and the Pirate Twins",
+    "artist": "Thomas Dolby",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ff/80/11ff809e-c43e-a1ed-59d5-eb0ddf47fd95/mzaf_8953067259999919724.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cinematic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_068",
+    "title": "Radio Silence",
+    "artist": "Thomas Dolby",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/74/48/1274484f-b19f-3613-cb38-f8a28bf2eb1c/mzaf_16619742326192387390.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "dry_claustrophobic",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_069",
+    "title": "Windpower",
+    "artist": "Thomas Dolby",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/70/86957021-37fb-329b-7a4d-912ea2b72487/mzaf_8306013508698851599.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
       "cinematic"
     ]
   },
   {
-    "id": "track_021",
-    "title": "It's My Life",
-    "artist": "Talk Talk",
+    "id": "track_070",
+    "title": "Lay Your Hands on Me",
+    "artist": "Thompson Twins",
     "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/42/58/a1425804-3ad7-2b9a-c5d6-93662e7a395e/mzaf_6265517163999713037.plus.aac.p.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/49/79/1e4979d2-0bff-9cb0-f375-8e10c1611e04/mzaf_14296618168703834368.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "romantic",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_071",
+    "title": "If You Were Here",
+    "artist": "Thompson Twins",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/e5/dd/61e5ddee-f09b-1f72-3c6c-79ba99e9d899/mzaf_10152781656309648547.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_072",
+    "title": "Doctor! Doctor!",
+    "artist": "Thompson Twins",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/ee/47/b8ee47cd-f75f-e74c-f7cd-e0f6086a9dbe/mzaf_6482453243411118911.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_073",
+    "title": "King for a Day",
+    "artist": "Thompson Twins",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/8d/ff/288dffd1-93fe-db64-0c07-373b519a40fa/mzaf_6445533066462027090.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_074",
+    "title": "In the Name of Love",
+    "artist": "Thompson Twins",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/36/b7/8036b732-b1e0-8633-bbbb-89dcea60de82/mzaf_12783270698369661973.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_075",
+    "title": "I Ran",
+    "artist": "A Flock of Seagulls",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bd/45/9ebd45a8-89c1-969b-f6b8-2321b18b8c21/mzaf_1158991891469424735.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_076",
+    "title": "Space Age Love Song",
+    "artist": "A Flock of Seagulls",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/60/14/d6601495-c309-4800-85dc-8d05cbe14db4/mzaf_4167419638824468579.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "icy_string_machine",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "romantic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_077",
+    "title": "Wishing",
+    "artist": "A Flock of Seagulls",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/ec/9b/f1ec9b83-d6dd-6d5d-0510-48e37852d5a6/mzaf_9399800435243553234.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_078",
+    "title": "Nightmares",
+    "artist": "A Flock of Seagulls",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/29/38/09293829-f79a-2c08-3b1b-9e9f30d8d58d/mzaf_9458079905627291924.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_079",
+    "title": "Telecommunication",
+    "artist": "A Flock of Seagulls",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/c4/ca/ccc4cad8-a017-555d-319c-1cc3c9a19ab5/mzaf_15739754247203813299.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_080",
+    "title": "You Can Run",
+    "artist": "A Flock of Seagulls",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/33/8b/1b338b32-7faf-0a4b-4576-3b20d0319f50/mzaf_1667592872005991696.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "anxious",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_081",
+    "title": "Always Something There to Remind Me",
+    "artist": "Naked Eyes",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/7b/75/a97b7502-553e-47f5-7e9a-77d2f90eb223/mzaf_15734989045858230519.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_082",
+    "title": "Promises, Promises",
+    "artist": "Naked Eyes",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/37/07/d13707d6-a840-dc61-c823-52549ce50d78/mzaf_12276955718049684542.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_083",
+    "title": "When the Lights Go Out",
+    "artist": "Naked Eyes",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5c/00/d45c0055-7eaa-76ce-487d-e24f9de91126/mzaf_34876529907008451.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_084",
+    "title": "",
+    "artist": "Naked Eyes",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/a0/7e/38a07efb-5ad6-b710-3e92-efbc8a94d9bb/mzaf_8980848650022470460.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_085",
+    "title": "Voices in My Head",
+    "artist": "Naked Eyes",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/4e/c3/6b4ec326-a394-4f37-0402-545d7876d046/mzaf_15040081499830466621.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_086",
+    "title": "Low Life",
+    "artist": "Naked Eyes",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/3a/54/a53a5437-59c7-ae80-a2be-f8f3386a595d/mzaf_4039288622607218253.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_087",
+    "title": "What's on Your Mind",
+    "artist": "Information Society",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/4b/0b/2d4b0b8b-d1f3-1f98-a071-a10d08e5daf4/mzaf_2784005609313376726.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "cold_detached",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_088",
+    "title": "Running",
+    "artist": "Information Society",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/eb/9f/25eb9fd7-b7eb-843b-c4f4-f45c44000f5c/mzaf_9456988152219147802.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_089",
+    "title": "Walking Away",
+    "artist": "Information Society",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/bc/cb/19bccb92-e4e6-5225-b288-a8b376b6bab3/mzaf_3900446327280095364.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_090",
+    "title": "Lay All Your Love on Me",
+    "artist": "Information Society",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/c6/d9/cac6d9e0-e607-b466-b340-8b52ebd41ee0/mzaf_13621970317090461503.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_091",
+    "title": "Repetition",
+    "artist": "Information Society",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/a4/a1/16a4a1b9-1fde-3946-7c18-6a5b889117c9/mzaf_214346666881172777.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "orchestra_hit"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_092",
+    "title": "Think",
+    "artist": "Information Society",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/42/36/b442367e-22d4-c599-878b-d6b62be15a8e/mzaf_3433652354875363663.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_093",
+    "title": "Boy",
+    "artist": "Book of Love",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/1c/0f/a11c0fde-395b-98ee-cc33-741d43c9c012/mzaf_11805796172311724462.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_094",
+    "title": "Book of Love",
+    "artist": "Book of Love",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/ad/0b/bfad0bab-754e-cfde-d867-84e3d31d3525/mzaf_5419093474579869548.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_095",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/f4/b2/daf4b26a-83da-1e34-bbba-546e253798c7/mzaf_14148949332076372597.plus.aac.p.m4a",
+    "subgenre": "electropop",
     "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
@@ -456,30 +2067,299 @@
     ]
   },
   {
-    "id": "track_022",
-    "title": "Talk Talk",
-    "artist": "Talk Talk",
-    "year": 1982,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/a9/12/cca912cc-168c-ab53-424c-ea24cc498566/mzaf_10194781279409406926.plus.aac.p.m4a",
-    "subgenre": "new_romantic",
-    "tempo_energy": "midtempo_groove",
+    "id": "track_096",
+    "title": "Big In Japan",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/84/32/9e84322b-8044-035e-eb1c-be16dddc1823/mzaf_17585078443078952641.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
       "arpeggiated_sequence",
-      "icy_string_machine"
+      "warm_analog_pad"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "drenched_chorus"
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_097",
+    "title": "Summer In Berlin",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/d4/c1/6fd4c183-4819-3bda-f063-79469e59e2d6/mzaf_15732023178680933489.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
     ],
     "mood_and_vibe": [
       "nocturnal",
-      "anxious",
+      "melancholic",
       "cold_detached"
     ]
   },
   {
-    "id": "track_023",
+    "id": "track_098",
+    "title": "Sounds Like a Melody",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/69/cc/9669cc84-b2a1-0d2f-db28-ca544ec9e69b/mzaf_5863433234091366851.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_099",
+    "title": "Big In Japan - Best Of-Version",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/cc/eb/a4cceb9c-5814-603f-3d8b-6628f08d0a45/mzaf_7115726404833449856.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_100",
+    "title": "A Victory of Love",
+    "artist": "Alphaville",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/fd/07/05fd07a4-1629-4ae2-2729-3957008d52ff/mzaf_10954647695925640564.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_101",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/03/4f/f2034f41-707f-7111-bc63-e5d3cf7f2240/mzaf_17215043934336702540.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_102",
+    "title": "The Sun Always Shines On TV",
+    "artist": "a-ha",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/7f/cc/a37fccc3-5465-010f-d79f-4cedd06a10fa/mzaf_10915559843062191245.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "melancholic",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_103",
+    "title": "Cry Wolf",
+    "artist": "a-ha",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/ce/97/fcce975a-1f13-5139-59d6-19afe17958d5/mzaf_7595996608933438510.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_104",
+    "title": "I've Been Losing You",
+    "artist": "a-ha",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/9f/5f/e79f5f65-3576-dff1-e5f9-cdc34ac0af61/mzaf_17186274904232455595.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_105",
+    "title": "Stay On These Roads",
+    "artist": "a-ha",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/1d/13/ba1d1390-42be-f67d-f55d-bc81ecfbabc2/mzaf_14781768301682065331.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_106",
+    "title": "Manhattan Skyline",
+    "artist": "a-ha",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/86/b0/5886b025-5c2d-04c4-99c7-ba0f62234f45/mzaf_18270796402308499302.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_107",
+    "title": "Take My Breath Away",
+    "artist": "Berlin",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fb/fb74fb0b-83f3-186a-4833-e0ebdb86cf10/mzaf_6965137412837280913.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "cinematic",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_108",
+    "title": "The Metro",
+    "artist": "Berlin",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/91/e4/c191e4ca-10a9-6a2a-b8c6-fd7eda8145bc/mzaf_4318121278501130471.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "nocturnal",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_109",
     "title": "Vienna",
     "artist": "Ultravox",
     "year": 1980,
@@ -502,7 +2382,7 @@
     ]
   },
   {
-    "id": "track_024",
+    "id": "track_110",
     "title": "Reap the Wild Wind",
     "artist": "Ultravox",
     "year": 1982,
@@ -525,7 +2405,99 @@
     ]
   },
   {
-    "id": "track_025",
+    "id": "track_111",
+    "title": "Dancing with Tears in My Eyes",
+    "artist": "Ultravox",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/4b/8e/384b8e43-cbd2-860a-256f-fc8185c63913/mzaf_7108870492855277686.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cinematic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_112",
+    "title": "The Voice",
+    "artist": "Ultravox",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/e3/1c/d3e31c3c-b487-ca38-af4a-a68eab55dacb/mzaf_7474574646497126469.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "nocturnal",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_113",
+    "title": "Sleepwalk",
+    "artist": "Ultravox",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/7d/cc/cd7dcc7a-82b0-0b99-b269-2b6188a21043/mzaf_7467534063278395756.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "nocturnal",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_114",
+    "title": "All Stood Still",
+    "artist": "Ultravox",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/2e/7c/c82e7c63-299a-8582-4655-e32fa9a0187e/mzaf_9621411999740097285.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "rubbery_moog_bass",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "anxious",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_115",
     "title": "Fade To Grey",
     "artist": "Visage",
     "year": 1980,
@@ -542,13 +2514,13 @@
       "drenched_chorus"
     ],
     "mood_and_vibe": [
-      "cold_detached",
       "nocturnal",
+      "cold_detached",
       "melancholic"
     ]
   },
   {
-    "id": "track_026",
+    "id": "track_116",
     "title": "Hungry Like the Wolf",
     "artist": "Duran Duran",
     "year": 1982,
@@ -565,11 +2537,12 @@
     ],
     "mood_and_vibe": [
       "neon_drenched",
+      "cinematic",
       "euphoric"
     ]
   },
   {
-    "id": "track_027",
+    "id": "track_117",
     "title": "Rio",
     "artist": "Duran Duran",
     "year": 1982,
@@ -585,13 +2558,102 @@
       "gated_reverb_snare"
     ],
     "mood_and_vibe": [
-      "neon_drenched",
       "euphoric",
-      "romantic"
+      "neon_drenched"
     ]
   },
   {
-    "id": "track_028",
+    "id": "track_118",
+    "title": "Save a Prayer",
+    "artist": "Duran Duran",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/c0/35/c8c035e6-c313-f4bc-9b9a-131c1d94ce5d/mzaf_8406888886099051982.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_119",
+    "title": "A View to a Kill",
+    "artist": "Duran Duran",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/8b/98/508b9899-0385-3612-2c6e-8b87109d8e91/mzaf_3056441733809607156.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "orchestra_hit"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_120",
+    "title": "The Reflex",
+    "artist": "Duran Duran",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/7e/98/d27e9851-9947-8237-444c-bf03f37a5b3e/mzaf_4058488760316550681.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_121",
+    "title": "Girls On Film",
+    "artist": "Duran Duran",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/35/d0/5135d08c-8d7b-3467-fe26-7c0d214aa0b9/mzaf_6487709579432902454.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_122",
     "title": "Living On The Ceiling",
     "artist": "Blancmange",
     "year": 1982,
@@ -608,15 +2670,503 @@
     ],
     "mood_and_vibe": [
       "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_123",
+    "title": "Game Above My Head",
+    "artist": "Blancmange",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/75/19/557519c1-6505-5eea-8ebb-a4d023824dcc/mzaf_6852108121760884016.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
       "anxious"
     ]
   },
   {
-    "id": "track_029",
-    "title": "Don't Tell Me",
+    "id": "track_124",
+    "title": "Blind Vision",
+    "artist": "Blancmange",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/aa/a8/ecaaa828-a2dd-9989-1134-988e32964704/mzaf_11839309142936550007.plus.aac.p.m4a",
+    "subgenre": "electropop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "euphoric",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_125",
+    "title": "The Day Before You Came",
     "artist": "Blancmange",
     "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/d6/9e/3fd69e67-9f06-c313-2d82-dfbd24f90040/mzaf_1144851507807862515.plus.aac.p.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/fb/68/2dfb68dc-fb92-433b-e464-48d33c1b6a9c/mzaf_13166146063951420567.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_126",
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/6d/0a/7f6d0a96-003a-d4d2-512b-2bdc6e3fc0aa/mzaf_1157165916668100286.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_127",
+    "title": "Gold",
+    "artist": "Spandau Ballet",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/f8/15/b8f815fb-5914-cb52-e68f-6f5c0a469498/mzaf_765034740982396254.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_128",
+    "title": "Through the Barricades",
+    "artist": "Spandau Ballet",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/ba/c7/1abac7b7-8b17-283f-dcbb-917aa3c2a9c8/mzaf_16482098813352251046.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "stadium_reverb",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cinematic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_129",
+    "title": "Muscle Bound",
+    "artist": "Spandau Ballet",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/d3/99/7dd39952-f1cb-15c7-fecc-c98308bab817/mzaf_10463336643559963253.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_130",
+    "title": "Only When You Leave",
+    "artist": "Spandau Ballet",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/69/7c/ac697c2d-ab9e-26fa-18cc-e893128c817d/mzaf_14581382937320037352.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_131",
+    "title": "Highly Strung",
+    "artist": "Spandau Ballet",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/bf/de/6fbfdeb2-97ea-928d-109c-890bd6e33efc/mzaf_787390970746414149.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "cinematic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_132",
+    "title": "Too Shy",
+    "artist": "Kajagoogoo",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/77/42/6b7742c7-7a9a-3329-cb89-9c82926432f8/mzaf_13166666944237627433.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "rubbery_moog_bass",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_133",
+    "title": "White Feathers",
+    "artist": "Kajagoogoo",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/34/02/96340252-4816-592c-b273-c8e1ac96d51c/mzaf_16212818316725313646.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_134",
+    "title": "Magician Man",
+    "artist": "Kajagoogoo",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/97/16/0d9716f1-9b07-20d2-ad02-b6514855437a/mzaf_7471839695260117815.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_135",
+    "title": "Lies & Promises",
+    "artist": "Kajagoogoo",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/5f/bd/d85fbdf6-31d1-3d4f-4d76-9e5b60271fe2/mzaf_6861965923765176738.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_136",
+    "title": "Hang On Now",
+    "artist": "Kajagoogoo",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/63/30/396330f6-c2b7-90f2-ed5c-b2bd1937a7d3/mzaf_15326959083106262738.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_137",
+    "title": "Ergonomics",
+    "artist": "Kajagoogoo",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2b/a4/a42ba47a-79cb-e232-3493-75d18328e5c1/mzaf_2306398014835809735.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "cold_detached",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_138",
+    "title": "Don't You",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/f3/33/a7f333bb-e8a9-abb7-2dec-8047fc7c44dc/mzaf_1962801421075449361.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_139",
+    "title": "All the Things She Said",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/57/3d/01573d69-5bc8-bdc3-d037-6e2204babefd/mzaf_14680885914518203305.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "contemplative",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_140",
+    "title": "Sanctify Yourself",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/d2/06/d1d2067c-f712-ca3a-e418-4245b7c9ddd8/mzaf_9354806688926274747.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_141",
+    "title": "New Gold Dream",
+    "artist": "Simple Minds",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/0f/1a/9d0f1a92-c55d-32d2-1348-444c9077c18c/mzaf_1883588088800287740.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "cinematic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_142",
+    "title": "Promised You a Miracle",
+    "artist": "Simple Minds",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7e/92/997e92ee-10d8-8900-e914-3166ed711c14/mzaf_9558908615238177735.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_143",
+    "title": "Love Song",
+    "artist": "Simple Minds",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3f/46/493f469e-1225-28c2-c81e-cb3ccff54d62/mzaf_7020591321741088177.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_144",
+    "title": "If You Leave",
+    "artist": "Orchestral Manoeuvres In the Dark",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/6f/e2/266fe251-60f6-84c8-f585-fa7aba12de16/mzaf_7498618780357338664.plus.aac.p.m4a",
+    "subgenre": "new_romantic",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "romantic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_145",
+    "title": "So In Love",
+    "artist": "Orchestral Manoeuvres In the Dark",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/83/55/7f83557e-cd18-d770-15ef-c30de688e3ba/mzaf_8779313296997422822.plus.aac.p.m4a",
     "subgenre": "sophisti_pop",
     "tempo_energy": "midtempo_groove",
     "synth_timbres": [
@@ -628,40 +3178,194 @@
       "drenched_chorus"
     ],
     "mood_and_vibe": [
+      "romantic",
       "melancholic",
       "contemplative"
     ]
   },
   {
-    "id": "track_030",
-    "title": "A Day",
-    "artist": "Clan of Xymox",
-    "year": 1985,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/ce/38/68ce3826-4534-a9c5-e029-79c6011bebc6/mzaf_11655697641641055009.plus.aac.p.m4a",
-    "subgenre": "darkwave",
-    "tempo_energy": "slow_ambient",
+    "id": "track_146",
+    "title": "Dreaming",
+    "artist": "Orchestral Manoeuvres In the Dark",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/5e/b3/aa5eb319-8279-b0cd-0a3f-0ab108babbce/mzaf_4149895035437459585.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
     "synth_timbres": [
       "warm_analog_pad",
-      "icy_string_machine",
-      "arpeggiated_sequence"
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_147",
+    "title": "Secret",
+    "artist": "Orchestral Manoeuvres In the Dark",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/75/ee/5f75eebc-6950-04d3-2f1c-6d7316f034a6/mzaf_4485178628426926684.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_148",
+    "title": "Electricity",
+    "artist": "Orchestral Manoeuvres In the Dark",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/5a/32/345a32b6-fdfe-c9cd-fdc7-4de1f1ecf754/mzaf_15391957358186662262.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
     ],
     "drums_and_mix": [
       "minimal_808",
-      "dry_claustrophobic"
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_149",
+    "title": "The Downtown Lights",
+    "artist": "The Blue Nile",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/6b/dc/836bdc62-baac-0ed6-f3ec-35e064badbf0/mzaf_4839048764515392820.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
     ],
     "mood_and_vibe": [
       "nocturnal",
       "melancholic",
-      "cold_detached"
+      "cinematic"
     ]
   },
   {
-    "id": "track_031",
-    "title": "Back Door",
-    "artist": "Clan of Xymox",
-    "year": 1986,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/33/c1/1633c176-905b-65f7-d9d9-7a6d891eb34c/mzaf_12632721472673642330.plus.aac.p.m4a",
-    "subgenre": "darkwave",
+    "id": "track_150",
+    "title": "Tinseltown in the Rain",
+    "artist": "The Blue Nile",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/84/c7/3884c73f-2e8b-3aa3-fc96-8449f5e179a6/mzaf_13757292914009613234.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_151",
+    "title": "Let's Go out Tonight",
+    "artist": "The Blue Nile",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/aa/ee/55aaee09-48c5-992b-b154-d17efa4b659d/mzaf_7690803233034086813.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_152",
+    "title": "Stay",
+    "artist": "The Blue Nile",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/36/e0/9f36e0fa-c62f-fc02-e0d1-1adce1cb0736/mzaf_6506574638272335513.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_153",
+    "title": "Over the Hillside",
+    "artist": "The Blue Nile",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f5/b0/a5/f5b0a50b-6ca6-3280-c00e-1d22f4f756fa/mzaf_18101936322816695002.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_154",
+    "title": "Saturday Night",
+    "artist": "The Blue Nile",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/10/38/39/103839aa-1230-d687-525b-aaf8e8be8c77/mzaf_14220682979438436623.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
     "tempo_energy": "slow_ambient",
     "synth_timbres": [
       "warm_analog_pad",
@@ -669,110 +3373,298 @@
     ],
     "drums_and_mix": [
       "minimal_808",
-      "dry_claustrophobic"
+      "drenched_chorus"
     ],
     "mood_and_vibe": [
       "nocturnal",
       "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_155",
+    "title": "Perfect Way",
+    "artist": "Scritti Politti",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/c0/89/53c08947-0ea5-2c34-9917-411c9f40cac7/mzaf_9402211928152416534.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_156",
+    "title": "Wood Beez",
+    "artist": "Scritti Politti",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/1e/f0/7d1ef0ca-9ac1-7118-54cb-f26ba9caeca3/mzaf_14707649063993538945.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_157",
+    "title": "Overnite",
+    "artist": "Scritti Politti",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/f6/af/edf6afd3-9266-aae2-62a7-4f8cc1f8571a/mzaf_14796294083283434961.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_158",
+    "title": "Boom! There She Was",
+    "artist": "Scritti Politti",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/70/a5/1f70a573-c0b1-115c-c0d3-acf6bd2fd3de/mzaf_13440441657349028228.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_159",
+    "title": "Absolute",
+    "artist": "Scritti Politti",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/e0/2d/f3e02dd7-3c17-cb5a-a8cb-8c32df507f31/mzaf_13919770733840378254.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "euphoric",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_160",
+    "title": "The \u201cSweetest Girl\"",
+    "artist": "Scritti Politti",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f7/b1/d9f7b181-91eb-07cc-62f9-aa86efd0b50a/mzaf_8845737899512495148.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
       "cold_detached"
     ]
   },
   {
-    "id": "track_032",
-    "title": "Collapsing New People",
-    "artist": "Fad Gadget",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/df/02/93df02e1-aa4c-50ae-e397-74234c38faf6/mzaf_15718134400116637552.plus.aac.p.m4a",
-    "subgenre": "minimal_synth",
-    "tempo_energy": "upbeat_dance",
-    "synth_timbres": [
-      "rubbery_moog_bass",
-      "arpeggiated_sequence"
-    ],
-    "drums_and_mix": [
-      "minimal_808",
-      "dry_claustrophobic"
-    ],
-    "mood_and_vibe": [
-      "cold_detached",
-      "anxious",
-      "nocturnal"
-    ]
-  },
-  {
-    "id": "track_033",
-    "title": "Coitus Interruptus",
-    "artist": "Fad Gadget",
-    "year": 1980,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/20/d2/0c/20d20c00-74bd-5d19-b9d6-111f01c1a91d/mzaf_7096999812367755250.plus.aac.p.m4a",
-    "subgenre": "minimal_synth",
-    "tempo_energy": "midtempo_groove",
-    "synth_timbres": [
-      "rubbery_moog_bass",
-      "arpeggiated_sequence"
-    ],
-    "drums_and_mix": [
-      "minimal_808",
-      "dry_claustrophobic"
-    ],
-    "mood_and_vibe": [
-      "cold_detached",
-      "anxious",
-      "nocturnal"
-    ]
-  },
-  {
-    "id": "track_034",
-    "title": "Underpass",
-    "artist": "John Foxx",
-    "year": 1980,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/dd/ec/1fddec49-d27c-9b93-0862-b3da2a428627/mzaf_15356179574650903169.plus.aac.p.m4a",
-    "subgenre": "minimal_synth",
+    "id": "track_161",
+    "title": "Wishful Thinking",
+    "artist": "China Crisis",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/da/c9/6ddac908-51c5-985d-f6e1-967bab49050b/mzaf_15344952758161236887.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
     "tempo_energy": "slow_ambient",
     "synth_timbres": [
-      "icy_string_machine",
-      "rubbery_moog_bass",
-      "arpeggiated_sequence"
-    ],
-    "drums_and_mix": [
-      "minimal_808",
-      "dry_claustrophobic"
-    ],
-    "mood_and_vibe": [
-      "cold_detached",
-      "nocturnal",
-      "anxious"
-    ]
-  },
-  {
-    "id": "track_035",
-    "title": "Smalltown Boy",
-    "artist": "Bronski Beat",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/1f/04/df1f0434-93bd-cff8-5c9c-82bc4c6f0ce2/mzaf_14954033875438018232.plus.aac.p.m4a",
-    "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
-    "synth_timbres": [
-      "arpeggiated_sequence",
+      "warm_analog_pad",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "gated_reverb_snare"
+      "drenched_chorus"
     ],
     "mood_and_vibe": [
       "melancholic",
-      "euphoric",
-      "nocturnal"
+      "contemplative"
     ]
   },
   {
-    "id": "track_036",
-    "title": "Why ?",
-    "artist": "Bronski Beat",
+    "id": "track_162",
+    "title": "Arizona Sky",
+    "artist": "China Crisis",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/33/dd/ae33dd1f-b05e-ca0b-a2f4-c3cd52d583fd/mzaf_2265654042816059891.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_163",
+    "title": "Black Man Ray",
+    "artist": "China Crisis",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/38/27/08382780-4a9f-09cf-a96f-1db71c4475e2/mzaf_10235169283686992915.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_164",
+    "title": "The Highest High",
+    "artist": "China Crisis",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3d/e3/403de3f2-9a66-4e79-e8b8-c9c81b884dc8/mzaf_17422051308176150959.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "melancholic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_165",
+    "title": "Tragedy and Mystery",
+    "artist": "China Crisis",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/02/4c/d3024c84-4f69-d50b-922d-e0ac1ae5819b/mzaf_1148312469576745603.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_166",
+    "title": "You Did Cut Me",
+    "artist": "China Crisis",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/a8/1b/99a81b3e-8d9b-fa89-d27b-b3c8f0ea73f2/mzaf_14344641615202287903.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_167",
+    "title": "It's My Life",
+    "artist": "Talk Talk",
     "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/bb/f9/96bbf92a-dd7b-08df-c112-9c3859e97a48/mzaf_12730275902688005071.plus.aac.p.m4a",
-    "subgenre": "hi_nrg",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/42/58/a1425804-3ad7-2b9a-c5d6-93662e7a395e/mzaf_6265517163999713037.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_168",
+    "title": "Talk Talk",
+    "artist": "Talk Talk",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/a9/12/cca912cc-168c-ab53-424c-ea24cc498566/mzaf_10194781279409406926.plus.aac.p.m4a",
+    "subgenre": "electropop",
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "arpeggiated_sequence",
@@ -780,25 +3672,391 @@
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "gated_reverb_snare"
+      "dry_claustrophobic"
     ],
     "mood_and_vibe": [
-      "euphoric",
       "anxious",
+      "cold_detached",
       "nocturnal"
     ]
   },
   {
-    "id": "track_037",
-    "title": "You Spin Me Round",
-    "artist": "Dead or Alive",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
-    "subgenre": "hi_nrg",
+    "id": "track_169",
+    "title": "Life's What You Make It",
+    "artist": "Talk Talk",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/a4/59/fba459aa-9032-3f55-99e9-bd5efd29a0b6/mzaf_9046061438651787087.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "cinematic",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_170",
+    "title": "Cars and Girls",
+    "artist": "Prefab Sprout",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/27/84/0227841f-e0ba-21cc-5522-05b413c4f477/mzaf_2138382573486937451.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_171",
+    "title": "When Love Breaks Down",
+    "artist": "Prefab Sprout",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/c1/b3/edc1b32c-10f0-ff04-2e8b-938cd5826d72/mzaf_4220951410890632341.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_172",
+    "title": "Bonny",
+    "artist": "Prefab Sprout",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/bb/b0/ffbbb0e0-a1e2-ada1-00fb-4e2d07baaa10/mzaf_68819757721621230.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_173",
+    "title": "Appetite",
+    "artist": "Prefab Sprout",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/5a/25/765a2560-0fc3-b863-26ad-cba61a87ff42/mzaf_18115829206937510782.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_174",
+    "title": "The King of Rock 'N' Roll",
+    "artist": "Prefab Sprout",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a0/09/0ea009c1-e4dc-5205-a23c-72a8c472168f/mzaf_3879341321823578486.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "brass_stabs",
-      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_175",
+    "title": "Moving the River",
+    "artist": "Prefab Sprout",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/51/3b/a3513bad-0a11-7170-3ddd-aedaa83f88bc/mzaf_3599537888854434970.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_176",
+    "title": "Breakout",
+    "artist": "Swing Out Sister",
+    "year": 1987,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_177",
+    "title": "Twilight World",
+    "artist": "Swing Out Sister",
+    "year": 1987,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_178",
+    "title": "Fooled By a Smile",
+    "artist": "Swing Out Sister",
+    "year": 1987,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_179",
+    "title": "Surrender",
+    "artist": "Swing Out Sister",
+    "year": 1987,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "cinematic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_180",
+    "title": "Waiting Game",
+    "artist": "Swing Out Sister",
+    "year": 1989,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "cinematic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_181",
+    "title": "After Hours",
+    "artist": "Swing Out Sister",
+    "year": 1987,
+    "preview_url": "",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "drenched_chorus",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "melancholic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_182",
+    "title": "Never Could Have Been Worse",
+    "artist": "Everything But the Girl",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8a/64/74/8a647449-335c-fe15-4a74-ece1316df2d6/mzaf_18056327454409499734.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "dry_claustrophobic",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_183",
+    "title": "I Don't Want to Talk About It",
+    "artist": "Everything But the Girl",
+    "year": 1988,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/1c/9d/de1c9d18-9d87-7fc9-fa1a-9a9bb2d2ee13/mzaf_18440340180375669587.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_184",
+    "title": "My Ever Changing Moods",
+    "artist": "The Style Council",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/ce/29/01ce2979-bba7-2234-0f09-bb0c32ee746d/mzaf_6311098871171617062.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_185",
+    "title": "The Paris Match",
+    "artist": "The Style Council",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/89/f2/7d89f230-a851-11b5-c8c1-f95226ecfa3b/mzaf_14386369802919543218.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_186",
+    "title": "Shout to the Top",
+    "artist": "The Style Council",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/a6/93/44a69305-d8a3-670e-b0c0-4886db77a6f8/mzaf_3361601870220925951.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
       "glassy_dx7_fm"
     ],
     "drums_and_mix": [
@@ -811,28 +4069,175 @@
     ]
   },
   {
-    "id": "track_038",
-    "title": "You Spin Me 'Round",
-    "artist": "Dead or Alive",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/09/38/61093833-a4d0-0880-3067-5129fbe5cb30/mzaf_9682008866138929348.plus.aac.p.m4a",
-    "subgenre": "hi_nrg",
-    "tempo_energy": "upbeat_dance",
+    "id": "track_187",
+    "title": "Long Hot Summer",
+    "artist": "The Style Council",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/4a/31/bc4a31cd-ecfc-78b6-7d51-09a4005b473c/mzaf_11194775752584777343.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
     "synth_timbres": [
-      "brass_stabs",
-      "arpeggiated_sequence"
+      "warm_analog_pad",
+      "icy_string_machine"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "gated_reverb_snare"
+      "drenched_chorus"
     ],
     "mood_and_vibe": [
-      "euphoric",
-      "neon_drenched"
+      "melancholic",
+      "contemplative",
+      "romantic"
     ]
   },
   {
-    "id": "track_039",
+    "id": "track_188",
+    "title": "Speak Like a Child",
+    "artist": "The Style Council",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/d6/fa/18d6fa54-961b-3c37-14b6-aa7ed1c86785/mzaf_11001037027803920381.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_189",
+    "title": "Oblivious",
+    "artist": "Aztec Camera",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/9f/38/519f388d-3e49-6403-7b90-1399832f3996/mzaf_12773387514708117520.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "contemplative",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_190",
+    "title": "Somewhere in My Heart",
+    "artist": "Aztec Camera",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/ae/69/2eae698a-1f1a-745b-ed85-301e836a007e/mzaf_5767895202263407739.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_191",
+    "title": "All I Need Is Everything",
+    "artist": "Aztec Camera",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/d5/aa/ead5aae1-8cbc-90af-a535-fe7a21bb8b99/mzaf_10212043080265165029.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_192",
+    "title": "Walk Out to Winter",
+    "artist": "Aztec Camera",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/90/a7/c490a7b8-dc86-69e1-4c00-db453728548b/mzaf_11259684147842048427.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_193",
+    "title": "Deep & Wide & Tall",
+    "artist": "Aztec Camera",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/25/7d/23257d5c-2a21-75f1-d3e8-cc59f2c2ee7a/mzaf_1456562234560961728.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "romantic",
+      "contemplative",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "track_194",
+    "title": "Still On Fire",
+    "artist": "Aztec Camera",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/8c/cd/698ccd6b-5d15-ee66-03da-0720a638e05b/mzaf_1635914981150237020.plus.aac.p.m4a",
+    "subgenre": "sophisti_pop",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "romantic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_195",
     "title": "I'm Ready",
     "artist": "Kano",
     "year": 1980,
@@ -846,7 +4251,7 @@
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "minimal_808"
+      "stadium_reverb"
     ],
     "mood_and_vibe": [
       "euphoric",
@@ -854,7 +4259,7 @@
     ]
   },
   {
-    "id": "track_040",
+    "id": "track_196",
     "title": "Can't Hold Back",
     "artist": "Kano",
     "year": 1981,
@@ -864,11 +4269,11 @@
     "synth_timbres": [
       "rubbery_moog_bass",
       "arpeggiated_sequence",
-      "brass_stabs"
+      "glassy_dx7_fm"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
-      "minimal_808"
+      "drenched_chorus"
     ],
     "mood_and_vibe": [
       "euphoric",
@@ -876,7 +4281,29 @@
     ]
   },
   {
-    "id": "track_041",
+    "id": "track_197",
+    "title": "Another Life",
+    "artist": "Kano",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/0b/83/bb0b8380-1810-1b60-a0a7-a4014e2b7d00/mzaf_6690983168878858143.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_198",
     "title": "The Night",
     "artist": "Valerie Dore",
     "year": 1984,
@@ -899,7 +4326,7 @@
     ]
   },
   {
-    "id": "track_042",
+    "id": "track_199",
     "title": "Guinnevere",
     "artist": "Valerie Dore",
     "year": 1984,
@@ -908,8 +4335,30 @@
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
-      "arpeggiated_sequence",
-      "warm_analog_pad"
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "romantic",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_200",
+    "title": "It's So Easy",
+    "artist": "Valerie Dore",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/26/d3/b726d3ef-e861-635f-b34f-62c53bef88dc/mzaf_3966366613331131883.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
     ],
     "drums_and_mix": [
       "crisp_linndrum",
@@ -918,38 +4367,16 @@
     "mood_and_vibe": [
       "euphoric",
       "neon_drenched",
-      "cinematic"
+      "romantic"
     ]
   },
   {
-    "id": "track_043",
-    "title": "Forever Young",
-    "artist": "Alphaville",
+    "id": "track_201",
+    "title": "Get Closer",
+    "artist": "Valerie Dore",
     "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/f4/b2/daf4b26a-83da-1e34-bbba-546e253798c7/mzaf_14148949332076372597.plus.aac.p.m4a",
-    "subgenre": "sophisti_pop",
-    "tempo_energy": "slow_ambient",
-    "synth_timbres": [
-      "warm_analog_pad",
-      "glassy_dx7_fm"
-    ],
-    "drums_and_mix": [
-      "crisp_linndrum",
-      "drenched_chorus"
-    ],
-    "mood_and_vibe": [
-      "melancholic",
-      "cinematic",
-      "contemplative"
-    ]
-  },
-  {
-    "id": "track_044",
-    "title": "Big In Japan",
-    "artist": "Alphaville",
-    "year": 1984,
-    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/84/32/9e84322b-8044-035e-eb1c-be16dddc1823/mzaf_17585078443078952641.plus.aac.p.m4a",
-    "subgenre": "electropop",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/c0/09/19c00987-f262-22b8-f79f-e9a63bad4e8e/mzaf_979401273789304499.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
     "tempo_energy": "upbeat_dance",
     "synth_timbres": [
       "glassy_dx7_fm",
@@ -961,9 +4388,1458 @@
       "gated_reverb_snare"
     ],
     "mood_and_vibe": [
-      "melancholic",
+      "neon_drenched",
       "euphoric",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_202",
+    "title": "Lancelot",
+    "artist": "Valerie Dore",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c5/df/a9c5df0d-4977-31b5-be9f-44a61e06f75b/mzaf_3305954919225427694.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_203",
+    "title": "Groove Don't Break My Heart",
+    "artist": "Den Harrow",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/c7/91/cf/c791cfb2-1dfe-3df8-c7d3-eac185931e92/mzaf_16442056743209483301.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_204",
+    "title": "Don't Break My Heart",
+    "artist": "Den Harrow",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/21/62/63/216263a7-3ecd-6a24-615a-f1dab6ab0d67/mzaf_17380723683767602117.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_205",
+    "title": "Broken Radio",
+    "artist": "Den Harrow",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/16/32/4b1632ca-2fcc-ac74-d0f0-823b248093ba/mzaf_2320582927721443849.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "neon_drenched",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_206",
+    "title": "Future Brain",
+    "artist": "Den Harrow",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/a0/6e/8da06e42-2968-bdcd-59b3-07ece057c37c/mzaf_7382550462163796508.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_207",
+    "title": "Mad Desire",
+    "artist": "Den Harrow",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/98/c9/7498c972-15df-e29f-3a57-1a2283f6fce6/mzaf_16562808992210687630.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_208",
+    "title": "Catch the Fox",
+    "artist": "Den Harrow",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/97/c7/49/97c7497a-594c-49dc-7b97-8bb8634b623e/mzaf_6330978759705286702.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_209",
+    "title": "Cheri Cheri Lady",
+    "artist": "Modern Talking",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/34/03/e6340345-255e-5429-defc-346d0b62e326/mzaf_8745545909993873786.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "romantic",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_210",
+    "title": "You're My Heart, You're My Soul",
+    "artist": "Modern Talking",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5e/1b/d45e1b8a-9628-5a2f-a605-5c2ac5be235b/mzaf_10720518036691292149.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_211",
+    "title": "Brother Louie",
+    "artist": "Modern Talking",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/3c/f9/063cf937-0db2-337f-5488-9c3631581097/mzaf_12093290339721772631.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_212",
+    "title": "Atlantis Is Calling",
+    "artist": "Modern Talking",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/8c/d8/fd8cd809-46e3-fcea-6a0e-9c699d166c69/mzaf_14508226677617744644.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched",
+      "romantic"
+    ]
+  },
+  {
+    "id": "track_213",
+    "title": "Geronimo's Cadillac",
+    "artist": "Modern Talking",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/bb/53/3cbb53a8-5983-028f-455b-46f63be05937/mzaf_5556010050156978534.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_214",
+    "title": "Do You Wanna",
+    "artist": "Modern Talking",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/5e/52/905e52af-da5b-a520-ee85-2633c84f0b81/mzaf_904666636504504502.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_215",
+    "title": "Maria Magdalena",
+    "artist": "Sandra",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/7b/3c/907b3cda-312b-4697-1cea-f4e1071f67da/mzaf_7524906220861059015.plus.aac.p.m4a",
+    "subgenre": "italo_disco",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "neon_drenched",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_216",
+    "title": "A Day",
+    "artist": "Clan of Xymox",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/ce/38/68ce3826-4534-a9c5-e029-79c6011bebc6/mzaf_11655697641641055009.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "icy_string_machine",
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_217",
+    "title": "Back Door",
+    "artist": "Clan of Xymox",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/33/c1/1633c176-905b-65f7-d9d9-7a6d891eb34c/mzaf_12632721472673642330.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "icy_string_machine",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_218",
+    "title": "No Words",
+    "artist": "Clan of Xymox",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/1d/37/311d379a-dbf9-42ae-755e-688ef1940cdf/mzaf_2038813087254239052.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_219",
+    "title": "Medusa",
+    "artist": "Clan of Xymox",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/1f/68/9c1f68c9-d75b-c079-1d66-e9efe7f1a436/mzaf_15164337533669839161.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_220",
+    "title": "Stranger",
+    "artist": "Clan of Xymox",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/b5/fe/38b5fe74-e21d-4ca1-594f-fd1d8ccda41f/mzaf_17418249581482203227.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_221",
+    "title": "Collapsing New People",
+    "artist": "Fad Gadget",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/df/02/93df02e1-aa4c-50ae-e397-74234c38faf6/mzaf_15718134400116637552.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_222",
+    "title": "Coitus Interruptus",
+    "artist": "Fad Gadget",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/20/d2/0c/20d20c00-74bd-5d19-b9d6-111f01c1a91d/mzaf_7096999812367755250.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_223",
+    "title": "State of the Nation",
+    "artist": "Fad Gadget",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/b1/6b/f0/b16bf075-f76e-64e6-2f9a-cb8e804d39e2/mzaf_407853500895874725.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_224",
+    "title": "Blind Eyes",
+    "artist": "Fad Gadget",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/ff/13/20/ff13200c-9a15-ba10-3966-3d16f26bf05f/mzaf_2293618578462674380.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_225",
+    "title": "Swallow It",
+    "artist": "Fad Gadget",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/52/8d/58528d70-7a41-b948-54b6-5865cc4c4052/mzaf_10426744885258470784.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_226",
+    "title": "Love Parasite",
+    "artist": "Fad Gadget",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/09/85/55/098555ff-e6d5-0da3-c143-49d245fa7eab/mzaf_4915478196703096257.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_227",
+    "title": "Underpass",
+    "artist": "John Foxx",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/dd/ec/1fddec49-d27c-9b93-0862-b3da2a428627/mzaf_15356179574650903169.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence",
+      "rubbery_moog_bass"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_228",
+    "title": "No-One Driving",
+    "artist": "John Foxx",
+    "year": 1980,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/53/bd/1053bdfc-342b-75b5-f2a8-b1cfa7aebbcb/mzaf_1720759681209370798.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_229",
+    "title": "Hazey Daze",
+    "artist": "Chris & Cosey",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/0b/75/280b7516-ec1e-b1f2-3bc8-244b2ded74f2/mzaf_1795584150658537527.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_230",
+    "title": "October",
+    "artist": "Chris & Cosey",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/3f/15/4a3f15d7-8180-615c-e8e0-c500e2b59bd5/mzaf_1369578809995415743.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_231",
+    "title": "Driving Blind",
+    "artist": "Chris & Cosey",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/ae/ae/56aeaefc-1ecb-0821-d0f1-542503cc1543/mzaf_14608766421014743557.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_232",
+    "title": "Walking Through Heaven",
+    "artist": "Chris & Cosey",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/ce/1a/0ace1aca-5fd2-b1b9-c693-bec86ce12ce6/mzaf_7478476376256741152.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_233",
+    "title": "Talk to Me",
+    "artist": "Chris & Cosey",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/87/d8/bd87d824-3a36-4dcf-2e48-9d7ec6413d82/mzaf_14626803384169600247.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "rubbery_moog_bass",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_234",
+    "title": "Love Cuts",
+    "artist": "Chris & Cosey",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ef/7e/3cef7e2f-8721-4bd7-4b95-d304f236c3a0/mzaf_12503102470688589831.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_235",
+    "title": "Inside Out",
+    "artist": "Martin Dupont",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/02/e6/7802e6ff-ec72-1ff0-7a67-b69af0cd09f9/mzaf_9337484774891860727.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_236",
+    "title": "I Met the Beast",
+    "artist": "Martin Dupont",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/31/a4/ed/31a4ed3a-4d29-6ffc-22ed-b509ac20f8ae/mzaf_10428982993966571149.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "melancholic",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_237",
+    "title": "He Saw the Light",
+    "artist": "Martin Dupont",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/99/1b/17991b3b-30de-a1e1-00fc-3a86afe74cfe/mzaf_3153281990912678083.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_238",
+    "title": "My Analyst Assez",
+    "artist": "Martin Dupont",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/e4/f9/94e4f9b4-a1c2-05cc-c7e7-1de7286e931e/mzaf_7575108527283800904.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "melancholic",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_239",
+    "title": "Love on My Side",
+    "artist": "Martin Dupont",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/88/00/828800ce-7fb6-b118-7f95-26289f27552d/mzaf_13828159807516980238.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_240",
+    "title": "Sleeper In Metropolis",
+    "artist": "Anne Clark",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/32/c1/6032c1cb-04dd-6fc1-b0af-cfc6a9507b6c/mzaf_13787533106101239047.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "nocturnal",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_241",
+    "title": "Hope Road",
+    "artist": "Anne Clark",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/67/fd/9967fd58-c287-e3d4-9993-8617294fef80/mzaf_2363913213795245163.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_242",
+    "title": "Poem for a Nuclear Romance",
+    "artist": "Anne Clark",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/39/43/d4394335-b9e4-147b-0237-a89c5c0b75ed/mzaf_3853467831581621464.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_243",
+    "title": "Wallies",
+    "artist": "Anne Clark",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/b3/0c/22b30cb3-31f6-f0a2-eb56-8088eb9cdcfe/mzaf_14421255481711683800.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "cold_detached",
+      "melancholic",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_244",
+    "title": "Homecoming",
+    "artist": "Anne Clark",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/e9/d3/36e9d315-8303-4ae4-30b4-e3175df115b9/mzaf_4034958448843758547.plus.aac.p.m4a",
+    "subgenre": "minimal_synth",
+    "tempo_energy": "slow_ambient",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "cold_detached",
+      "contemplative"
+    ]
+  },
+  {
+    "id": "track_245",
+    "title": "Lucretia My Reflection",
+    "artist": "The Sisters of Mercy",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/78/bc/4b78bc41-2290-4056-60f5-5e11a5e88ef1/mzaf_3086758924580242567.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "minimal_808",
+      "dry_claustrophobic"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cold_detached",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_246",
+    "title": "This Corrosion",
+    "artist": "The Sisters of Mercy",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/06/1b/c0061b23-e96a-ea6f-5e11-9c58c6e338f2/mzaf_17469499622216163821.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "orchestra_hit",
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "minimal_808",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cinematic",
+      "anxious"
+    ]
+  },
+  {
+    "id": "track_247",
+    "title": "More",
+    "artist": "The Sisters of Mercy",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/58/4a/a2584aa0-c2fc-4333-3369-19027749f0c6/mzaf_4871954498260252524.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "cinematic",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_248",
+    "title": "Dominion / Mother Russia",
+    "artist": "The Sisters of Mercy",
+    "year": 1987,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/7b/07/af7b07d3-9b0e-6122-09b0-6d4071eb1036/mzaf_9150606060908989189.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "warm_analog_pad",
+      "icy_string_machine"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "cinematic",
+      "nocturnal",
+      "melancholic"
+    ]
+  },
+  {
+    "id": "track_249",
+    "title": "Marian",
+    "artist": "The Sisters of Mercy",
+    "year": 1985,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5f/c5/745fc521-c44b-20b0-8405-acc1a81a790a/mzaf_3403508922809568463.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "midtempo_groove",
+    "synth_timbres": [
+      "icy_string_machine",
+      "warm_analog_pad"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "minimal_808"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
+      "cold_detached"
+    ]
+  },
+  {
+    "id": "track_250",
+    "title": "Temple of Love",
+    "artist": "The Sisters of Mercy",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/1a/33/131a3300-775f-bc0a-afb6-1f3594d20bdd/mzaf_14374424186871629141.plus.aac.p.m4a",
+    "subgenre": "darkwave",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "icy_string_machine",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "gated_reverb_snare",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "nocturnal",
+      "melancholic",
       "cinematic"
+    ]
+  },
+  {
+    "id": "track_251",
+    "title": "Smalltown Boy",
+    "artist": "Bronski Beat",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/1f/04/df1f0434-93bd-cff8-5c9c-82bc4c6f0ce2/mzaf_14954033875438018232.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum"
+    ],
+    "mood_and_vibe": [
+      "melancholic",
+      "anxious",
+      "euphoric"
+    ]
+  },
+  {
+    "id": "track_252",
+    "title": "Why ?",
+    "artist": "Bronski Beat",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/bb/f9/96bbf92a-dd7b-08df-c112-9c3859e97a48/mzaf_12730275902688005071.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "drenched_chorus"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "anxious",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_253",
+    "title": "I Feel Love",
+    "artist": "Bronski Beat",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/f6/9a/b8f69a84-7a3e-dd85-12c8-4563046a6eed/mzaf_3901588004251388309.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_254",
+    "title": "Hit That Perfect Beat",
+    "artist": "Bronski Beat",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/24/9b/cf249b8e-a256-c3ce-943f-da6599013049/mzaf_18325681429268790491.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_255",
+    "title": "It Ain't Necessarily So",
+    "artist": "Bronski Beat",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/a2/53/3da253b7-61af-4499-51d0-8e606a9baccc/mzaf_14719481089339398510.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "rubbery_moog_bass",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_256",
+    "title": "I Feel Love / Johnny Remember Me",
+    "artist": "Bronski Beat",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/99/5a/7b995ace-22f7-7dfa-61f2-93e73bb5ea56/mzaf_2326576196926584558.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "nocturnal"
+    ]
+  },
+  {
+    "id": "track_257",
+    "title": "You Spin Me Round",
+    "artist": "Dead or Alive",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence",
+      "glassy_dx7_fm"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_258",
+    "title": "You Spin Me 'Round",
+    "artist": "Dead or Alive",
+    "year": 1984,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/09/38/61093833-a4d0-0880-3067-5129fbe5cb30/mzaf_9682008866138929348.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "brass_stabs",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_259",
+    "title": "Don't Stop",
+    "artist": "Sylvester",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/69/52/2d6952f0-3921-5ce0-8dbb-1c1be2b2a7a0/mzaf_7513928728308601319.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_260",
+    "title": "Someone Like You",
+    "artist": "Sylvester",
+    "year": 1986,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/6b/6a/8a6b6a10-57d4-dd12-87ab-b7dab9d0f15e/mzaf_11319031882976890925.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_261",
+    "title": "Can't Stop Dancing",
+    "artist": "Sylvester",
+    "year": 1989,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9e/71/899e71f2-0f7b-87af-8d85-ff186cc8ebb8/mzaf_12497865491980156640.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "upbeat_dance",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "gated_reverb_snare"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_262",
+    "title": "Do You Wanna Funk?",
+    "artist": "Patrick Cowley",
+    "year": 1982,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/f8/b5/58f8b5fe-0b09-6407-0120-07e1d278379f/mzaf_8925513049354236334.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_263",
+    "title": "Megatron Man",
+    "artist": "Patrick Cowley",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/17/84/b71784ec-6fce-af6e-e4dc-69aa3aa5b018/mzaf_75040305025587131.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "rubbery_moog_bass",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_264",
+    "title": "Menergy",
+    "artist": "Patrick Cowley",
+    "year": 1981,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/e4/50/61e45085-8d3f-534a-80d0-d1a3d5229781/mzaf_965916739677811123.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_265",
+    "title": "Right On Target",
+    "artist": "Patrick Cowley",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/6b/83/da6b834d-115a-dbc3-b9d4-71195def5c10/mzaf_16609172684769993156.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_266",
+    "title": "Pushing Too Hard",
+    "artist": "Patrick Cowley",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/38/36/4b38366b-2e11-8115-dc0c-797c3bfc1621/mzaf_1706303752105968893.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "arpeggiated_sequence",
+      "brass_stabs"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
+    ]
+  },
+  {
+    "id": "track_267",
+    "title": "I Wanna Take You Home",
+    "artist": "Patrick Cowley",
+    "year": 1983,
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/9a/23/cf9a2326-6d2b-4831-31da-cfeee7462884/mzaf_5352531156153249873.plus.aac.p.m4a",
+    "subgenre": "hi_nrg",
+    "tempo_energy": "high_energy_club",
+    "synth_timbres": [
+      "glassy_dx7_fm",
+      "rubbery_moog_bass",
+      "arpeggiated_sequence"
+    ],
+    "drums_and_mix": [
+      "crisp_linndrum",
+      "stadium_reverb"
+    ],
+    "mood_and_vibe": [
+      "euphoric",
+      "neon_drenched"
     ]
   }
 ]
