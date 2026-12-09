@@ -115,11 +115,18 @@ if st.button("Start Rolling Radio", type="primary") and prompt_input:
             f"If the user asks for a blend of two styles, include both in subgenres."
         )
         vibe = get_vibe(full_prompt)
-        st.session_state.current_vibe = vibe
-        next_t = pick_next_track(tracks, vibe, st.session_state.played_ids)
-        if next_t:
-            st.session_state.played_ids.add(next_t["id"])
-            st.session_state.current_track = next_t
+        if vibe is None:
+            st.warning("Google's AI server is temporarily busy (503). Please click 'Start Rolling Radio' again in a few seconds!")
+        else:
+            st.session_state.current_vibe = vibe
+            next_t = pick_next_track(tracks, vibe, st.session_state.played_ids)
+            if not next_t:
+                st.session_state.played_ids.clear()
+                next_t = pick_next_track(tracks, vibe, st.session_state.played_ids)
+            if next_t:
+                st.session_state.played_ids.add(next_t["id"])
+                st.session_state.current_track = next_t
+
 
 # Display Now Playing Card & Rolling Controls
 if st.session_state.current_track and st.session_state.current_vibe:
