@@ -240,7 +240,7 @@ if st.session_state.current_track and st.session_state.current_vibe:
 
     col1, col2, col3 = st.columns(3)
     
-        def advance_queue(refresh_ai: bool):
+    def advance_queue(refresh_ai: bool):
         if refresh_ai:
             fb = ""
             if st.session_state.liked:
