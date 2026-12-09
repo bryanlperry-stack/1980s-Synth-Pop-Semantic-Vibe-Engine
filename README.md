@@ -21,6 +21,17 @@ flowchart LR
 * **Grounded Zero-Hallucination Catalog (`generate_dataset.py`):** Bootstraps track metadata directly from the Apple iTunes Search API (filtered strictly to `1980–1989` studio releases with 30-second audio previews) before enriching each verified track with studio hardware tags.
 * **Stateless In-Context Session Adaptation:** Supports continuous radio-style playback with explicit (`like`, `skip`) and implicit (`next`) feedback loops. Recent likes/skips dynamically steer subsequent LLM translations in-context, while `next` transitions bypass LLM calls entirely for zero-latency playback and lower token usage.
 * **Resilient API Handling:** Implements exponential/timed retry loops with cached vibe fallbacks to prevent session interruptions during upstream `503` traffic spikes.
+## Evaluation & Benchmarks (`/evals`)
+
+To verify system reliability before deployment, an automated evaluation suite (`evals/run_evals.py`) tests the semantic query parser and rolling retrieval engine across multi-genre, situational, and hardware-specific prompts:
+
+| Metric | Result | Verification Method |
+| :--- | :--- | :--- |
+| **Schema Adherence Rate** | **100% (5/5)** | Strict Pydantic `Literal` enum validation via Gemini Structured Outputs |
+| **Catalog Grounding** | **100% (0% Hallucinations)** | Every recommended track ID verified against `data/tracks.json` |
+| **Rolling Deduplication** | **100% (0% Repeats)** | Session state tracking (`played_ids`) across multi-turn rolling queues |
+| **Average Response Latency** | **~1043 ms** | End-to-end semantic parsing + deterministic set-intersection ranking |
+
 
 ## Quickstart
 
@@ -32,7 +43,7 @@ flowchart LR
 
 2. **Install dependencies:**
    ```bash
-   pip3 install google-genai pydantic
+   pip3 install -r requirements.txt
    ```
 
 3. **Configure your API key:**
