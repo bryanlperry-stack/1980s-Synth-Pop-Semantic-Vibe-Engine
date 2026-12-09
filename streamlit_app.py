@@ -45,7 +45,6 @@ class VibeQuery(BaseModel):
     mood_and_vibe: List[Mood] = Field(min_length=1, max_length=3)
     reasoning: str
 
-@st.cache_data
 def load_tracks():
     with open("data/tracks.json", "r", encoding="utf-8") as file:
         return json.load(file)
@@ -74,15 +73,15 @@ def fallback_keyword_vibe(prompt_text: str) -> VibeQuery:
     if any(w in text for w in ["slow", "contemplative", "sad", "melanchol", "ambient", "ballad", "chill"]):
         tempo = "slow_ambient"
         moods = ["contemplative", "melancholic"]
-    elif any(w in text for w in ["fast", "dance", "disco", "party", "upbeat", "energy"]):
+    elif any(w in text for w in ["fast", "dance", "danceable", "disco", "party", "upbeat", "energy", "club", "energetic"]):
         tempo = "upbeat_dance"
         moods = ["euphoric", "neon_drenched"]
 
     return VibeQuery(
         subgenres=subgenres[:2],
         tempo_energy=tempo,
-        synth_timbres=["warm_analog_pad", "glassy_dx7_fm"],
-        drums_and_mix=["gated_reverb_snare", "crisp_linndrum"],
+        synth_timbres=["arpeggiated_sequence", "brass_stabs"],
+        drums_and_mix=["motorik_pulse", "crisp_linndrum"],
         mood_and_vibe=moods,
         reasoning="Matched using deterministic local 1980s keyword parser while upstream LLM API was busy."
     )
@@ -108,47 +107,68 @@ def get_vibe(prompt_text: str, current_vibe=None):
 def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
     if recent_artists is None:
         recent_artists = []
-    scored = []
-    slow_moods = {"contemplative", "melancholic", "cold_detached"}
-    fast_moods = {"euphoric", "neon_drenched"}
 
-    for track in tracks:
-        if track["id"] in played_ids:
-            continue
-        score = 0
+    def score_candidates(strict_tempo: bool):
+        scored = []
+        slow_moods = {"contemplative", "melancholic", "cold_detached"}
+        fast_moods = {"euphoric", "neon_drenched"}
 
-        # Artist separation: heavily penalize artists played in the last 2 tracks
-        if track["artist"].lower() in [a.lower() for a in recent_artists[-2:]]:
-            score -= 15
+        for track in tracks:
+            if track["id"] in played_ids:
+                continue
 
-        # 1. Tempo & Energy matching
-        track_tempo = track.get("tempo_energy", "midtempo_groove")
-        if track_tempo == vibe.tempo_energy:
-            score += 5
-        elif (vibe.tempo_energy == "slow_ambient" and track_tempo in ["upbeat_dance", "high_energy_club"]) or \
-             (vibe.tempo_energy in ["upbeat_dance", "high_energy_club"] and track_tempo == "slow_ambient"):
-            score -= 6
+            track_tempo = track.get("tempo_energy", "midtempo_groove")
 
-        # 2. Subgenre matching
-        if track["subgenre"] in vibe.subgenres:
-            score += 3
+            # HARD FILTER 1: User wants slow_ambient -> block fast/dance tracks
+            if strict_tempo and vibe.tempo_energy == "slow_ambient":
+                if track_tempo in ["upbeat_dance", "high_energy_club"]:
+                    continue
 
-        # 3. Hardware & Mix overlap
-        score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 2
-        score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 2
+            # HARD FILTER 2: User wants upbeat/club -> block slow_ambient tracks
+            if strict_tempo and vibe.tempo_energy in ["upbeat_dance", "high_energy_club"]:
+                if track_tempo == "slow_ambient":
+                    continue
 
-        # 4. Mood overlap + Mood clash penalty
-        track_moods = set(track["mood_and_vibe"])
-        vibe_moods = set(vibe.mood_and_vibe)
-        score += len(track_moods & vibe_moods) * 2
-        if (vibe_moods & slow_moods) and (track_moods & fast_moods):
-            score -= 4
+            score = 0
 
-        scored.append((score, track))
-    if not scored:
+            # Artist separation: penalize artists played in the last 2 tracks
+            if track["artist"].lower() in [a.lower() for a in recent_artists[-2:]]:
+                score -= 15
+
+            # 1. Tempo & Energy matching (Heavy weight)
+            if track_tempo == vibe.tempo_energy:
+                score += 6
+            elif vibe.tempo_energy in ["upbeat_dance", "high_energy_club"] and track_tempo in ["upbeat_dance", "high_energy_club"]:
+                score += 4
+
+            # 2. Subgenre matching
+            if track["subgenre"] in vibe.subgenres:
+                score += 3
+
+            # 3. Hardware & Mix overlap
+            score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 2
+            score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 2
+
+            # 4. Mood overlap + Mood clash penalty
+            track_moods = set(track["mood_and_vibe"])
+            vibe_moods = set(vibe.mood_and_vibe)
+            score += len(track_moods & vibe_moods) * 2
+            if (vibe_moods & slow_moods) and (track_moods & fast_moods):
+                score -= 5
+            if (vibe_moods & fast_moods) and (track_moods & slow_moods):
+                score -= 5
+
+            scored.append((score, track))
+        return scored
+
+    candidates = score_candidates(strict_tempo=True)
+    if not candidates:
+        candidates = score_candidates(strict_tempo=False)
+    if not candidates:
         return None
-    scored.sort(key=lambda x: x[0], reverse=True)
-    return scored[0][1]
+
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    return candidates[0][1]
 
 # 3. Web App UI Setup
 st.set_page_config(page_title="80s Synth-Pop Vibe Radio", page_icon="🎹")
@@ -171,23 +191,28 @@ for key, default in [
 
 prompt_input = st.text_input(
     "Describe your 80s synth-pop vibe:",
-    placeholder="e.g., slow contemplative synth pop, or European 80s discotheque"
+    placeholder="e.g., fast danceable 80s synth pop, or slow contemplative synth pop"
 )
 
 if st.button("Start Rolling Radio", type="primary") and prompt_input:
+    # Reset session history on a brand-new vibe search so old slow/fast tracks don't pollute it
     st.session_state.prompt = prompt_input
+    st.session_state.played_ids = set()
+    st.session_state.recent_artists = []
+    st.session_state.liked = []
+    st.session_state.skipped = []
+
     with st.spinner("Translating vibe into 1980s studio hardware & tempo tags..."):
         full_prompt = (
             f"Translate this music vibe into 1980s synth-pop sonic tags: '{prompt_input}'. "
-            f"Pay strict attention to tempo_energy (e.g. 'slow contemplative' must map to 'slow_ambient' "
-            f"and 'contemplative'/'melancholic'). Include up to 2 subgenres if blended."
+            f"Pay strict attention to tempo_energy: "
+            f"- 'slow', 'contemplative', 'ballad', 'ambient' -> 'slow_ambient'. "
+            f"- 'fast', 'dance', 'danceable', 'upbeat', 'disco' -> 'upbeat_dance' or 'high_energy_club'. "
+            f"Include up to 2 subgenres if blended."
         )
         vibe = get_vibe(full_prompt)
         st.session_state.current_vibe = vibe
         next_t = pick_next_track(tracks, vibe, st.session_state.played_ids, st.session_state.recent_artists)
-        if not next_t:
-            st.session_state.played_ids.clear()
-            next_t = pick_next_track(tracks, vibe, st.session_state.played_ids, st.session_state.recent_artists)
         if next_t:
             st.session_state.played_ids.add(next_t["id"])
             st.session_state.recent_artists.append(next_t["artist"])
@@ -223,24 +248,4 @@ if st.session_state.current_track and st.session_state.current_vibe:
                 fb += f" User liked: {', '.join(st.session_state.liked[-3:])}."
             if st.session_state.skipped:
                 fb += f" User skipped: {', '.join(st.session_state.skipped[-3:])}."
-            full_p = f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'.{fb}"
-            st.session_state.current_vibe = get_vibe(full_p, st.session_state.current_vibe)
-        next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
-        if not next_t:
-            st.session_state.played_ids.clear()
-            next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
-        st.session_state.played_ids.add(next_t["id"])
-        st.session_state.recent_artists.append(next_t["artist"])
-        st.session_state.current_track = next_t
-        st.rerun()
-
-    if col1.button("👍 Like & Keep Rolling"):
-        st.session_state.liked.append(f"{track['artist']} - {track['title']}")
-        advance_queue(refresh_ai=True)
-
-    if col2.button("⏭️ Next Track"):
-        advance_queue(refresh_ai=False)
-
-    if col3.button("👎 Skip & Steer Away"):
-        st.session_state.skipped.append(f"{track['artist']} - {track['title']}")
-        advance_queue(refresh_ai=True)
+            full_p = (
