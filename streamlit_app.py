@@ -1,20 +1,26 @@
 import os
 import json
 import time
+import random
 import streamlit as st
 from typing import Literal, List
 from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
 
-# 1. Load API Key
-if "GEMINI_API_KEY" in st.secrets:
+# 1. Load API Key safely
+api_key_loaded = False
+if "GEMINI_API_KEY" in st.secrets and st.secrets["GEMINI_API_KEY"]:
     os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
+    api_key_loaded = True
 elif os.path.exists(".env"):
     with open(".env", "r") as f:
         for line in f:
             if line.startswith("GEMINI_API_KEY="):
-                os.environ["GEMINI_API_KEY"] = line.strip().split("=", 1)[1]
+                val = line.strip().split("=", 1)[1]
+                if val:
+                    os.environ["GEMINI_API_KEY"] = val
+                    api_key_loaded = True
 
 # 2. Controlled Vocabulary Schema
 Subgenre = Literal[
@@ -83,10 +89,12 @@ def fallback_keyword_vibe(prompt_text: str) -> VibeQuery:
         synth_timbres=["arpeggiated_sequence", "brass_stabs"],
         drums_and_mix=["motorik_pulse", "crisp_linndrum"],
         mood_and_vibe=moods,
-        reasoning="Matched using deterministic local 1980s keyword parser while upstream LLM API was busy."
+        reasoning="Fallback local keyword parser used (Gemini API unavailable or key missing)."
     )
 
 def get_vibe(prompt_text: str, current_vibe=None):
+    if not api_key_loaded:
+        return fallback_keyword_vibe(prompt_text)
     client = genai.Client()
     for attempt in range(2):
         try:
@@ -102,30 +110,10 @@ def get_vibe(prompt_text: str, current_vibe=None):
             return VibeQuery.model_validate_json(response.text)
         except Exception:
             time.sleep(1.5)
-    return current_vibe if current_vibe is not None else fallback_keyword_vibe(prompt_text)
+    return fallback_keyword_vibe(prompt_text)
 
-def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
-    if recent_artists is None:
-        recent_artists = []
-        for track in tracks:
-            if track["id"] in played_ids:
-                continue
-
-            track_tempo = track.get("tempo_energy", "midtempo_groove")
-
-            # HARD FILTER 1: User wants slow_ambient -> block fast/dance tracks
-            if strict_tempo and vibe.tempo_energy == "slow_ambient":
-                if track_tempo in ["upbeat_dance", "high_energy_club"]:
-                    continue
-
-            # HARD FILTER 2: Any non-slow request strictly blocks slow_ambient ballads
-            if strict_tempo and vibe.tempo_energy != "slow_ambient":
-                if track_tempo == "slow_ambient":
-                    continue
-
-            score = 0
-
-    def score_candidates(strict_tempo: bool):
+def pick_next_track(tracks, vibe, played_ids, recent_artists):
+    def score_candidates(strict_tempo: bool, strict_artist: bool):
         scored = []
         slow_moods = {"contemplative", "melancholic", "cold_detached"}
         fast_moods = {"euphoric", "neon_drenched"}
@@ -134,29 +122,28 @@ def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
             if track["id"] in played_ids:
                 continue
 
+            if strict_artist and track["artist"].lower() in [a.lower() for a in recent_artists[-3:]]:
+                continue
+
             track_tempo = track.get("tempo_energy", "midtempo_groove")
 
             if strict_tempo and vibe.tempo_energy == "slow_ambient":
-                if track_tempo in ["upbeat_dance", "high_energy_club"]:
+                if track_tempo != "slow_ambient":
                     continue
 
             if strict_tempo and vibe.tempo_energy in ["upbeat_dance", "high_energy_club"]:
+                if track_tempo not in ["upbeat_dance", "high_energy_club"]:
+                    continue
+
+            if strict_tempo and vibe.tempo_energy == "midtempo_groove":
                 if track_tempo == "slow_ambient":
                     continue
 
             score = 0
-
-            if track["artist"].lower() in [a.lower() for a in recent_artists[-2:]]:
-                score -= 15
-
             if track_tempo == vibe.tempo_energy:
                 score += 6
-            elif vibe.tempo_energy in ["upbeat_dance", "high_energy_club"] and track_tempo in ["upbeat_dance", "high_energy_club"]:
-                score += 4
-
             if track["subgenre"] in vibe.subgenres:
                 score += 3
-
             score += len(set(track["synth_timbres"]) & set(vibe.synth_timbres)) * 2
             score += len(set(track["drums_and_mix"]) & set(vibe.drums_and_mix)) * 2
 
@@ -168,27 +155,28 @@ def pick_next_track(tracks, vibe, played_ids, recent_artists=None):
             if (vibe_moods & fast_moods) and (track_moods & slow_moods):
                 score -= 5
 
+            # Tiny random tie-breaker so identical scores rotate naturally
+            score += random.uniform(0, 0.5)
             scored.append((score, track))
         return scored
 
-    candidates = score_candidates(strict_tempo=True)
-    if not candidates:
-        candidates = score_candidates(strict_tempo=False)
-    if not candidates:
-        return None
-
-    candidates.sort(key=lambda x: x[0], reverse=True)
-    return candidates[0][1]
+    for strict_t, strict_a in [(True, True), (True, False), (False, True), (False, False)]:
+        candidates = score_candidates(strict_t, strict_a)
+        if candidates:
+            candidates.sort(key=lambda x: x[0], reverse=True)
+            return candidates[0][1]
+    return None
 
 # 3. Web App UI Setup
 st.set_page_config(page_title="80s Synth-Pop Vibe Radio", page_icon="🎹")
 st.title("🎹 1980s Synth-Pop Vibe Radio")
-st.caption("Semantic Vibe Search & Rolling Queue powered by Gemini + Constrained Decoding")
+st.caption("v2.1 — Strict Tempo Filtering & Anti-Repeat Rolling Queue")
 
 tracks = load_tracks()
+st.sidebar.metric("Catalog Size", f"{len(tracks)} Verified Tracks")
 
 for key, default in [
-    ("played_ids", set()),
+    ("played_ids", []),
     ("recent_artists", []),
     ("liked", []),
     ("skipped", []),
@@ -199,6 +187,8 @@ for key, default in [
     if key not in st.session_state:
         st.session_state[key] = default
 
+st.sidebar.metric("Tracks Played This Session", len(st.session_state.played_ids))
+
 prompt_input = st.text_input(
     "Describe your 80s synth-pop vibe:",
     placeholder="e.g., fast danceable 80s synth pop, or slow contemplative synth pop"
@@ -206,7 +196,7 @@ prompt_input = st.text_input(
 
 if st.button("Start Rolling Radio", type="primary") and prompt_input:
     st.session_state.prompt = prompt_input
-    st.session_state.played_ids = set()
+    st.session_state.played_ids = []
     st.session_state.recent_artists = []
     st.session_state.liked = []
     st.session_state.skipped = []
@@ -223,7 +213,7 @@ if st.button("Start Rolling Radio", type="primary") and prompt_input:
         st.session_state.current_vibe = vibe
         next_t = pick_next_track(tracks, vibe, st.session_state.played_ids, st.session_state.recent_artists)
         if next_t:
-            st.session_state.played_ids.add(next_t["id"])
+            st.session_state.played_ids.append(next_t["id"])
             st.session_state.recent_artists.append(next_t["artist"])
             st.session_state.current_track = next_t
 
@@ -242,7 +232,7 @@ if st.session_state.current_track and st.session_state.current_vibe:
     if track.get("preview_url"):
         st.audio(track["preview_url"])
 
-    with st.expander("See AI Sonic Translation & Reasoning"):
+    with st.expander("See AI Sonic Translation & Reasoning", expanded=True):
         st.write(f"**Target Subgenres:** {vibe.subgenres}")
         st.write(f"**Target Pacing & Mood:** `{vibe.tempo_energy}` | {vibe.mood_and_vibe}")
         st.write(f"**Target Hardware:** {vibe.synth_timbres} + {vibe.drums_and_mix}")
@@ -257,9 +247,5 @@ if st.session_state.current_track and st.session_state.current_vibe:
                 fb += f" User liked: {', '.join(st.session_state.liked[-3:])}."
             if st.session_state.skipped:
                 fb += f" User skipped: {', '.join(st.session_state.skipped[-3:])}."
-            full_p = f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'. Maintain the requested tempo_energy unless user feedback changes it.{fb}"
-            st.session_state.current_vibe = get_vibe(full_p, st.session_state.current_vibe)
-        next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
-        if not next_t:
-            st.session_state.played_ids.clear()
-            next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
+            full_p = (
+                f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'. "
