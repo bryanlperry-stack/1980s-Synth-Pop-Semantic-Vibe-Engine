@@ -240,12 +240,31 @@ if st.session_state.current_track and st.session_state.current_vibe:
 
     col1, col2, col3 = st.columns(3)
     
-    def advance_queue(refresh_ai: bool):
+        def advance_queue(refresh_ai: bool):
         if refresh_ai:
             fb = ""
             if st.session_state.liked:
                 fb += f" User liked: {', '.join(st.session_state.liked[-3:])}."
             if st.session_state.skipped:
                 fb += f" User skipped: {', '.join(st.session_state.skipped[-3:])}."
-            full_p = (
-                f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'. "
+            full_p = f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'. Maintain the requested tempo_energy unless user feedback changes it.{fb}"
+            st.session_state.current_vibe = get_vibe(full_p, st.session_state.current_vibe)
+        next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
+        if not next_t:
+            st.session_state.played_ids = []
+            next_t = pick_next_track(tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists)
+        st.session_state.played_ids.append(next_t["id"])
+        st.session_state.recent_artists.append(next_t["artist"])
+        st.session_state.current_track = next_t
+        st.rerun()
+
+    if col1.button("👍 Like & Keep Rolling"):
+        st.session_state.liked.append(f"{track['artist']} - {track['title']}")
+        advance_queue(refresh_ai=True)
+
+    if col2.button("⏭️ Next Track"):
+        advance_queue(refresh_ai=False)
+
+    if col3.button("👎 Skip & Steer Away"):
+        st.session_state.skipped.append(f"{track['artist']} - {track['title']}")
+        advance_queue(refresh_ai=True)
