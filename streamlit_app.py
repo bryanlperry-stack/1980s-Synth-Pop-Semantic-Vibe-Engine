@@ -250,3 +250,53 @@ if st.session_state.current_track and st.session_state.current_vibe:
     vibe = st.session_state.current_vibe
 
     st.divider()
+    st.subheader(f"Now Playing: {track['artist']} — {track['title']} ({track['year']})")
+    st.markdown(
+        f"**Subgenre:** `{track['subgenre']}` | **Tempo:** `{track.get('bpm', 'N/A')} BPM` (`{track.get('tempo_energy', 'N/A')}`) | "
+        f"**Mood:** `{', '.join(track['mood_and_vibe'])}`"
+    )
+    st.markdown(f"**Synths:** `{', '.join(track['synth_timbres'])}` | **Mix:** `{', '.join(track['drums_and_mix'])}`")
+
+    if track.get("preview_url"):
+        st.audio(track["preview_url"])
+
+    with st.expander("See AI Sonic Translation & Reasoning", expanded=True):
+        st.write(f"**Target Subgenres:** {vibe.subgenres}")
+        st.write(f"**Target Pacing & Mood:** `{vibe.tempo_energy}` | {vibe.mood_and_vibe}")
+        st.write(f"**Target Hardware:** {vibe.synth_timbres} + {vibe.drums_and_mix}")
+        st.write(f"**Reasoning:** {vibe.reasoning}")
+
+    col1, col2, col3 = st.columns(3)
+
+    def advance_queue(refresh_ai: bool):
+        tempo_ov, sub_ov = detect_prompt_overrides(st.session_state.prompt)
+        if refresh_ai:
+            fb = ""
+            if st.session_state.liked:
+                fb += f" User liked: {', '.join(st.session_state.liked[-3:])}."
+            if st.session_state.skipped:
+                fb += f" User skipped: {', '.join(st.session_state.skipped[-3:])}."
+            full_p = f"Translate this vibe into 1980s synth-pop tags: '{st.session_state.prompt}'.{fb}"
+            st.session_state.current_vibe = get_vibe(full_p, raw_user_prompt=st.session_state.prompt)
+        next_t = pick_next_track(
+            tracks, st.session_state.current_vibe, st.session_state.played_ids, st.session_state.recent_artists,
+            has_explicit_tempo=bool(tempo_ov), has_explicit_subgenre=bool(sub_ov)
+        )
+        if next_t:
+            if next_t["id"] in st.session_state.played_ids:
+                st.session_state.played_ids = []
+            st.session_state.played_ids.append(next_t["id"])
+            st.session_state.recent_artists.append(next_t["artist"])
+            st.session_state.current_track = next_t
+        st.rerun()
+
+    if col1.button("👍 Like & Keep Rolling"):
+        st.session_state.liked.append(f"{track['artist']} - {track['title']}")
+        advance_queue(refresh_ai=True)
+
+    if col2.button("⏭️ Next Track"):
+        advance_queue(refresh_ai=False)
+
+    if col3.button("👎 Skip & Steer Away"):
+        st.session_state.skipped.append(f"{track['artist']} - {track['title']}")
+        advance_queue(refresh_ai=True)
